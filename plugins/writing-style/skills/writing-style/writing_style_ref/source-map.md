@@ -6,7 +6,7 @@ The reference combines all 96 reusable entries: 38 from writing-style-library-v1
 
 | Topic | Resolution |
 | --- | --- |
-| Dissertation voice | Use the impersonal dissertation preference recorded in Claude WRD-02. Retain v1's emphasis on concrete subjects and purposeful passives. Original first-person quotations remain evidence. |
+| Paper and dissertation voice | For general research papers, prefer active voice with `we` for the authors' actions and concrete active subjects, using passive voice sparingly. Reserve the impersonal dissertation preference recorded in Claude WRD-02 (and purposeful passives) for dissertations or when impersonal prose is explicitly requested. Original first-person quotations remain evidence of Hang's paper voice. |
 | Evidence verbs | Change the grammatical subject without automatically changing found to suggested. Select the verb by the claim's evidential job. |
 | Literal synthesis wording | Replace v1's proposed Read together opening with These findings suggest or a specific statement of the connection, following Claude's literal wording preference. Preserve the underlying synthesis structure. |
 | Sentence length and fixed counts | Keep the observed short-to-medium cadence, but treat about 20 words, seven introduction moves, one intuition, and a three-sentence example as flexible patterns. Preserve meaning and necessary conditions. |
