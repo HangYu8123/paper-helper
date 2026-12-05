@@ -88,6 +88,9 @@ def main():
     ap.add_argument('--common', type=float, default=4.0, help='Zipf frequency at or above which a word counts as common English')
     ap.add_argument('--out', help='write the report to this Markdown file instead of printing it')
     ap.add_argument('--limit', type=int, default=0, help='list at most this many words per group')
+    ap.add_argument('--domain-vocab', help='optional domain_vocabulary.json whose terms and acronyms count as known domain vocabulary')
+    ap.add_argument('--avoid-only', action='store_true',
+                    help='for non-HRI papers: report only common academic words to avoid (and optional domain vocabulary coverage) rather than flagging HRI-lexicon misses')
     args = ap.parse_args()
 
     data = load()
@@ -104,6 +107,31 @@ def main():
     ref_lex = {k.lower(): v for k, v in data.get('reference_lexicon', {}).items()}
     ref_acr = {k: v for k, v in data.get('reference_lexicon', {}).items() if vc.is_acronym(k)}
     ref_surface = set(data.get('reference_surface', []))
+
+    domain_words, domain_acronyms, domain_phrases = set(), set(), []
+    domain_source = None
+    if args.domain_vocab:
+        dpath = Path(args.domain_vocab)
+        if dpath.is_file():
+            ddata = json.loads(dpath.read_text(encoding='utf-8'))
+            domain_source = dpath.as_posix()
+            for row in ddata.get('words') or []:
+                term = str(row.get('term') or '').strip().lower()
+                if term:
+                    domain_words.add(term)
+            for row in ddata.get('phrases') or []:
+                term = str(row.get('term') or '').strip().lower()
+                if term:
+                    domain_phrases.append(term)
+                    for part in re.findall(r'[a-z][a-z0-9-]*', term):
+                        if len(part) >= 3:
+                            domain_words.add(part)
+            for row in ddata.get('acronyms') or []:
+                term = str(row.get('term') or '').strip()
+                if term:
+                    domain_acronyms.add(term)
+                    domain_words.add(term.lower())
+    domain_hits = defaultdict(int)
 
     def ref_note(counts):
         return vc.ref_summary(counts)
@@ -146,6 +174,11 @@ def main():
                                           or general.get(p.lower(), 0) >= args.common for p in parts):
                     continue   # a new compound of known words, such as AIRL-based or robot-specific
                 if vc.is_acronym(w):
+                    if form in domain_acronyms or vc.lemma(w, domain_acronyms) in domain_acronyms:
+                        domain_hits[form] += 1
+                        continue
+                    if args.avoid_only:
+                        continue
                     if form in known or vc.lemma(w, known) in known:
                         continue
                     group, key = 'acronym', form
@@ -153,9 +186,14 @@ def main():
                 else:
                     base = vc.lemma(low, known_lower)
                     forms = {low, base} | set(vc.lemma_candidates(low))
+                    if forms & domain_words:
+                        matched_d = sorted(forms & domain_words)[0]
+                        domain_hits[matched_d] += 1
                     if forms & avoid:
                         group, key = 'avoid', base
-                    elif forms & known_lower or is_known_form(forms, known_lower) or forms & also_known:
+                    elif args.avoid_only:
+                        continue
+                    elif forms & domain_words or forms & known_lower or is_known_form(forms, known_lower) or forms & also_known:
                         continue
                     else:
                         parts = low.split('-')
@@ -182,19 +220,24 @@ def main():
                 if len(h['where']) < 3 and where not in h['where']:
                     h['where'].append(where)
         flat = text.replace('\n', ' ')
-        for t in field:
-            rx = vc.term_regex(t['forms'], t['flags'])
-            for m in rx.finditer(flat):
-                h = hits[('field', t['term'])]
-                h['group'] = 'field'
-                h['count'] += 1
-                bits = [t['tier'], ref_note(t.get('reference', {})), nearest.get(t['term'], '')]
-                h['note'] = '; '.join(b for b in bits[:2] if b) + (f"; nearest: {bits[2]}" if bits[2] else '')
-                if related.get(t['term']):
-                    h['note'] += f"; related, not equivalent: {related[t['term']]}"
-                where = f'{path.as_posix()}:{text.count(chr(10), 0, m.start()) + 1}'
-                if len(h['where']) < 3 and where not in h['where']:
-                    h['where'].append(where)
+        for phrase in domain_phrases:
+            cnt = len(re.findall(r'\b' + re.escape(phrase) + r'\b', flat, re.I))
+            if cnt:
+                domain_hits[phrase] += cnt
+        if not args.avoid_only:
+            for t in field:
+                rx = vc.term_regex(t['forms'], t['flags'])
+                for m in rx.finditer(flat):
+                    h = hits[('field', t['term'])]
+                    h['group'] = 'field'
+                    h['count'] += 1
+                    bits = [t['tier'], ref_note(t.get('reference', {})), nearest.get(t['term'], '')]
+                    h['note'] = '; '.join(b for b in bits[:2] if b) + (f"; nearest: {bits[2]}" if bits[2] else '')
+                    if related.get(t['term']):
+                        h['note'] += f"; related, not equivalent: {related[t['term']]}"
+                    where = f'{path.as_posix()}:{text.count(chr(10), 0, m.start()) + 1}'
+                    if len(h['where']) < 3 and where not in h['where']:
+                        h['where'].append(where)
 
     # A word reported as a name in one place and as an ordinary word elsewhere is not a name.
     for (group, key), h in list(hits.items()):
@@ -204,12 +247,16 @@ def main():
             other['where'] = (other['where'] + h['where'])[:3]
             del hits[(group, key)]
 
+    mode_note = " Mode: avoid-only (non-HRI advisory check)." if args.avoid_only else ""
+    domain_note = f" Domain vocabulary: {domain_source} ({len(domain_hits)} terms matched)." if domain_source else ""
     out = [f"# Vocabulary check\n",
            f"Files: {', '.join(p.as_posix() for p in files)}\n",
            f"Checked against [Hang's technical vocabulary](tech-vocabulary.md), built on {data['built']}. "
-           f"{checked:,} content words of {total:,} words were checked. A word counts as common English at Zipf {args.common} or above.\n"]
+           f"{checked:,} content words of {total:,} words were checked. A word counts as common English at Zipf {args.common} or above."
+           f"{mode_note}{domain_note}\n"]
+    active_groups = OrderedDict([('avoid', GROUPS['avoid'])]) if args.avoid_only else GROUPS
     summary = []
-    for g, title in GROUPS.items():
+    for g, title in active_groups.items():
         rows = sorted(((k, h) for (gg, k), h in hits.items() if gg == g), key=lambda x: (-x[1]['count'], x[0].lower()))
         summary.append(f'{len(rows)} {title.lower()}')
         if not rows:
@@ -227,6 +274,13 @@ def main():
                 z = general.get(k.lower())
                 extra = f'{z:.1f}' if z else 'below 3.0'
             out.append(f"| {k} | {h['count']} | {', '.join(h['where'])} | {extra} |")
+        out.append('')
+    if domain_source and domain_hits:
+        out.append(f'## Domain vocabulary terms matched ({len(domain_hits)})\n')
+        out.append(f'Terms recognized from `{domain_source}` (not flagged as unfamiliar).\n')
+        out.append('| Term | Uses here |\n| --- | ---: |')
+        for term, cnt in sorted(domain_hits.items(), key=lambda x: (-x[1], x[0].lower()))[:args.limit or 50]:
+            out.append(f'| {term} | {cnt} |')
         out.append('')
     out.insert(3, 'Found: ' + '; '.join(summary) + '.\n')
     report = '\n'.join(out).rstrip() + '\n'

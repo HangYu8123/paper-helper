@@ -1162,8 +1162,6 @@ From prior work, binary feedback is expected to be noise-reduced and scalar feed
 
 Note written with the suggestion: This is the only first-person sentence left in Chapters 1 to 9. It follows a bold run-in head, which is probably why the pronoun review did not list it. The form is the one of H2 in the same section ("are expected to be").
 
-Used in: [Impersonal dissertation voice](../hangs-writing-style-reference.md#impersonal-dissertation-voice).
-
 ### OA-506
 
 **Accepted** · weight 1 · Claim matched to the evidence · Chapter 5 · From “Thumbs Up” to “10 out of 10” · Chapter 5 › Methodology › Hypotheses, `chapters/steady.tex`, line 197

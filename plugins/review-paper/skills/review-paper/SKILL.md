@@ -19,7 +19,7 @@ It uses other skills of the same collection, shared with the `polish-paper` skil
 
 | Skill | Needed | Use |
 | --- | --- | --- |
-| `writing-style` | Yes | Hang's writing style reference, and the rest of its references only when needed (see step 5) |
+| `writing-style` | Yes | The compact general-paper guide (`writing-style-guide.md`) by default, and its evidence archives (`writing_style_ref/`, `committee_style_ref/`) only when needed (see step 5) |
 | `html-templates` | Yes | The review template, and the editing template for edits to a manuscript's text |
 | `find-sota-papers` | No | The literature search for the related-work check in step 3, in its light mode |
 | `writing-vocabulary` | No | The author's vocabulary, for word choice |
@@ -28,11 +28,11 @@ Below, `<html-templates>`, `<find-sota-papers>`, `<writing-vocabulary>`, and `<w
 
 | What | Where |
 | --- | --- |
-| Manuscript | The paper PDF in the paper folder. If the folder has several PDFs and it is unclear which is the manuscript, ask. |
+| Manuscript | The paper PDF in the paper folder (or the `.tex` sections and project records in internal-draft mode). If the folder has several PDFs and it is unclear which is the manuscript, ask. |
 | Reference review, optional | Usually `<paper>/review.pdf`, or a file the user names. Treat it as a second opinion to verify against the manuscript. |
 | Review rules | [references/guideline.md](references/guideline.md), Hang's guideline for the sections, their order, and the rules for each one |
 | Past reviews, optional | `previous_reviews/previous_reviews` in the folder that holds the paper folder, or a file Hang names. They are confidential, so they are not part of this skill. |
-| Writing style | Hang's writing style reference, `<writing-style>/writing_style_ref/hangs-writing-style-reference.md`. The rest of `<writing-style>/writing_style_ref/` and `<writing-style>/committee_style_ref/` only when needed (see step 5). When installed, the vocabulary, `<writing-vocabulary>/vocabulary.md`. |
+| Writing style | `<writing-style>/writing-style-guide.md` (default read), plus `<writing-style>/field-conventions.md` for long documents. Open `<writing-style>/writing_style_ref/` and `<writing-style>/committee_style_ref/` only when needed (see step 5). When installed, `<writing-vocabulary>/vocabulary.md` (advisory for non-HRI papers). |
 | Review template | `<html-templates>/review_template/`. Its `review.html` header comment (lines 1 to 116) is the specification of `review-data.js`. |
 | Editing template | `<html-templates>/edit_template/`. Used only for edits to a manuscript's text (see "Edits to a manuscript's text"). |
 | Checker and format example | `SKILL_DIR/review-tools/check_review.js` and [review-data-format.md](review-tools/review-data-format.md), in this skill |
@@ -67,6 +67,17 @@ In an external review, do not analyze an observation on the authors' behalf. Whe
 The rule applies to the weaknesses, the areas for improvement, and the recommendation. The summary and the strengths describe what the paper establishes and need no questions.
 
 When the paper is Hang's own or a co-author's, an explanation of an observation and a suggested fix are useful, since the author can act on them. Mark such an explanation as a reading, not a finding.
+
+### Internal-draft mode (partial `.tex` drafts, e.g., Stages 4–12)
+
+When reviewing the author's own partial draft or single section inside an iterative workflow (such as HiTL-autoresearch Stages 4, 7, 9, or 11), switch explicitly to **internal-draft mode** rather than forcing external-referee conventions onto an unfinished section:
+
+- **Explain and propose fixes.** Unlike an external peer review, diagnose the likely cause of an unstated assumption, logical jump, weak control, or mismatched claim, mark it as a reading, and propose a concrete fix or option the author can decide on.
+- **Read `.tex` and stage records directly.** Do not fail or stall waiting for a compiled PDF when reviewing `.tex` sections or `research/experiment_plan.json`. Still visually inspect any rendered figures that exist (`figures/pipeline/method_draft/preview.png`, `figures/setup/*`).
+- **Reuse verified project literature.** Draw on `research/core_related_work.md` and `reports/*.md` instead of repeating full Step 3 web searches on every intermediate stage, running a targeted literature check only when a specific novelty, SOTA, or baseline claim is unverified.
+- **Run substantive claim checks, never a checkbox summary.** Audit every central claim against [references/calibration.md](references/calibration.md): check logical gaps, missing assumptions, failure cases (`must_fail`), scope creep, and whether planned experiments actually isolate the claimed mechanism. Put concrete, evidence-backed findings on the stage review page (or state the specific checks attempted and verified if a section genuinely passes).
+
+For a **complete manuscript** (standalone peer review or Stage 20 full-paper review), run the full 11-step workflow below — preferably in a **fresh session or isolated subagent context** separate from drafting — including the interactive review page (`review.html` + `review-data.js`), the 8–16-state argument state machine, the `calibration.md` skeptic pass, and `node SKILL_DIR/review-tools/check_review.js`.
 
 ## Workflow
 
@@ -143,10 +154,10 @@ List each of its points and decide whether it holds, partly holds, or does not h
 
 - [references/guideline.md](references/guideline.md) in full. It sets the sections, their order, and the rules for each one. Its `@` names refer to the files in the table under "Using this skill".
 - Hang's past reviews in full, when they are available (see the table under "Using this skill"). They show Hang's voice and the recommendation template. Without them, use the recommendation form in [references/review-voice.md](references/review-voice.md).
-- Hang's writing style reference, `<writing-style>/writing_style_ref/hangs-writing-style-reference.md`: its opening through the Quick reference, then the patterns under Wording preference, Sentence style, and Sentence structure as they come up. When the `writing-vocabulary` skill is installed, read its `vocabulary.md` first and use it for word choice; without it, use the Vocabulary patterns of Hang's reference and the paper's own terms. Dissertation structure, the dissertation's impersonal voice, and the slide and film patterns do not set the style of a peer review.
-- [references/review-voice.md](references/review-voice.md), which distills Hang's reviewing voice and the sentence rules from the style reference that apply to reviews.
+- The compact writing style guide, `<writing-style>/writing-style-guide.md` (default read: Core philosophy, Quick reference, Voice, Direct subjects without nominalized filler, Plain tone vs. story, Words to avoid, Few colons and semicolons, and Review cards). When the `writing-vocabulary` skill is installed, consult its `vocabulary.md` for Hang's HRI/robot-learning terms (advisory for other fields) and use the paper's own terms. Dissertation structure and the slide and film patterns do not set the style of a peer review.
+- [references/review-voice.md](references/review-voice.md), which distills Hang's reviewing voice and the sentence rules from the style guide that apply to reviews.
 
-The Quick reference and the review voice cover ordinary reviews. The rest of the `writing-style` skill is a large source library; open its evidence and review records, or the committee reference, `<writing-style>/committee_style_ref/committee-writing-style-reference.md`, for conventions of published writing, only when Hang disputes a wording choice, when a pattern states a rule without the case at hand, or when Hang asks. Search by heading or pattern name, and read only the entries needed. Hang's current instructions and Hang's reference take precedence over older examples that are casual, verbose, or heavily first person. Use "the authors", the method, or the results as the subject by default. Keep first person for a personal concern, a recommendation, or the requested expertise caveat.
+The compact style guide and the review voice cover ordinary reviews. The evidence archives inside `writing-style` (`<writing-style>/writing_style_ref/hangs-writing-style-reference.md` and `<writing-style>/committee_style_ref/committee-writing-style-reference.md`) are large; open them only when Hang disputes a wording choice, when a rule needs the weighted evidence behind it, or when Hang asks. Search by heading or pattern name, and read only the entries needed. Hang's current instructions and the style guide take precedence over older examples that are casual, verbose, or heavily first person. Use "the authors", the method, or the results as the subject by default. Keep first person for a personal concern, a recommendation, or the requested expertise caveat.
 
 ### 6. Draft the five sections
 

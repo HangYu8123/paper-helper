@@ -375,13 +375,13 @@
       "guidance": "Each writer settles on a small set of names for the document and repeats them. Writer A writes this dissertation (31 times in the chapters) and this work (55), and also this dissertation work for what was done during the degree. Writer B writes this dissertation (21) and this work (26). Writer C uses this dissertation and this thesis as equivalents (5 and 7). None of them calls the document a paper.",
       "forms": [
         "This dissertation presents [contribution].",
-        "In this work, [term] is defined as [definition].",
+        "In this work, we define [term] as [definition].",
         "The remainder of this document is organized as follows.",
-        "[Analysis or dataset] was [performed / collected] as part of this dissertation work."
+        "We [performed / collected] [analysis or dataset] as part of this dissertation work."
       ],
-      "in_hangs_dissertation": "Keep this dissertation for the whole program and this chapter for one study, as Hang's reference already says. This work is common in all three and is acceptable for a short reference to the program. Choose dissertation or thesis and use only that one. A chapter that came from a paper should not call itself this paper.",
+      "in_hangs_dissertation": "Use this dissertation for the whole program and this chapter for one study when naming the document, while using active voice with we for the authors' actions. This work is common in all three and is acceptable for a short reference to the program. Choose dissertation or thesis and use only that one. A chapter that came from a paper should not call itself this paper.",
       "related_in_hangs_reference": [
-        "Impersonal dissertation voice",
+        "Active voice and matching subjects",
         "Established dissertation terminology"
       ],
       "examples": [
@@ -435,14 +435,14 @@
       "guidance": "A chapter or the dissertation is the subject of a small set of verbs. Writer A uses presents, introduces, describes, reviews, and discusses. Writer B uses presents, describes, and reviews. Writer C, who writes with we, uses propose, present, introduce, formalize, and showcase. The verb says what kind of content follows, so reviews announces literature, introduces announces a new model or method, and presents announces a study or its results.",
       "forms": [
         "This chapter reviews [literature] in [fields].",
-        "This chapter introduces [model or method], in which [one-clause description].",
+        "In this chapter, we introduce [model or method], in which [one-clause description].",
         "This chapter presents [number] studies that [purpose].",
-        "This chapter describes [system or procedure]."
+        "In this chapter, we formalize [problem] and describe [system or procedure]."
       ],
-      "in_hangs_dissertation": "These verbs match the ones in Hang's reference. A chapter can present, introduce, review, or describe. It does not collect data or find results. Formalize promises a formal definition, so use it only where one follows.",
+      "in_hangs_dissertation": "These verbs work with we or with a chapter as the subject when describing what a section covers. A chapter can present, introduce, review, or describe, while we should be used for collecting data, running studies, or finding results. Formalize promises a formal definition, so use it only where one follows.",
       "related_in_hangs_reference": [
         "Research actions",
-        "Impersonal dissertation voice"
+        "Active voice and matching subjects"
       ],
       "examples": [
         {
@@ -494,9 +494,9 @@
       "relation": "same",
       "guidance": "Writer A moves each contribution through a fixed chain of verbs. A model is formalized, an algorithm is developed from it, the algorithm is instantiated for one task, and the instance is validated or evaluated in a study. The same verbs return in every chapter opening and summary, so the reader always knows which step a sentence reports. Writer B uses designed and built for the platform, evaluated for a method on a benchmark, and validated for an idea that an experiment tests. Writer C uses test for hypotheses and showcase for a demonstration of a framework in one setting.",
       "forms": [
-        "[Method] is instantiated for [task type] and evaluated in [study].",
-        "[Idea] was validated in [setting] with [participants].",
-        "[Framework] was evaluated on [benchmark or task] against [baselines]."
+        "We instantiate [method] for [task type] and evaluate it in [study].",
+        "We validated [idea] in [setting] with [participants].",
+        "We evaluated [framework] on [benchmark or task] against [baselines]."
       ],
       "in_hangs_dissertation": "Useful for the method chapters, where a general idea is followed by one implementation and one evaluation. Keep Hang's limit on validate, which needs a stated check. Evaluate does not say that the outcome was favorable.",
       "related_in_hangs_reference": [
@@ -547,7 +547,7 @@
       "guidance": "Enable is the shared verb for what the research makes possible for a robot or a person. It appears 1.2, 0.9, and 1.4 times per 1,000 words in Writer A, Writer B, and Writer C. Its object is an agent and an action, as in enable robots to detect. Leverage is rarer (0.2, 0.4, and 0.4 per 1,000 words) and means using something that already exists, such as a prior result, a dependency between two problems, or a dataset.",
       "forms": [
         "[Method] enables [agent] to [action] without [requirement].",
-        "This chapter leverages [existing result or structure] to [purpose]."
+        "We leverage [existing result or structure] to [purpose]."
       ],
       "in_hangs_dissertation": "Both verbs are familiar to these readers, and leveraging is already in the title of the dissertation. Give enable an agent and an action. Hang's reference prefers the operation to a vague benefit, so follow enable with what the method does.",
       "related_in_hangs_reference": [
@@ -597,11 +597,11 @@
       "relation": "same",
       "guidance": "The central idea of a method is named as an idea before it is implemented. Writer B writes our main insight is that and our key methodological insight. Writer C writes the core insight of this dissertation, the intuition is that, and our observation is that. Writer A uses insight for what a study yields, as in provides key insight into. The sentence that follows the label is short enough to remember and is repeated in the abstract, the chapter, and the conclusion.",
       "forms": [
-        "The main insight of this chapter is that [relationship].",
+        "Our main insight is that [relationship].",
         "The intuition is that if [condition], then [consequence].",
         "[Study] provides insight into [question]."
       ],
-      "in_hangs_dissertation": "This is the handoff from a finding to a method in Hang's reference. State the intuition once in a sentence and reuse that sentence. In the impersonal voice, the insight belongs to the chapter or the method.",
+      "in_hangs_dissertation": "This is the handoff from a finding to a method in Hang's reference. State the intuition once in a sentence and reuse that sentence.",
       "related_in_hangs_reference": [
         "An intuition leading to an operation",
         "A study finding leading to a method"
@@ -656,7 +656,7 @@
       "relation": "same",
       "guidance": "Participants is the word inside a study for all three. Outside a study the words differ by field. Writer A writes users, target users, and group members. Writer B writes people, users, and interactants. Writer C writes the human or the person for the teacher in a method, end-users for the people a system is built for, and non-expert users or novice users when experience matters. Each study states the number of participants, how they were recruited, and the limits of the sample.",
       "forms": [
-        "[N] participants were recruited from [population].",
+        "We recruited [N] participants from [population].",
         "Participants experienced one of [N] conditions.",
         "Non-expert users can use [approach] to [teach / provide] [signal]."
       ],
@@ -968,16 +968,16 @@
         "writer_b",
         "writer_c"
       ],
-      "relation": "differs",
-      "guidance": "This is the largest measured difference among the three, and between them and Hang's draft. We, our, and us appear 6.7 times per 1,000 words in Writer A, 18.0 in Writer B, and 25.7 in Writer C. Hang's draft has 0.0. Writer A's abstract, introduction, chapter abstracts, and summaries are almost entirely impersonal, with this work, the model, and passive verbs as subjects, and we appears inside the study sections. Writer B and Writer C use we throughout, also for work by the single author. Writer C changes to I in the final chapter for her own plans. Writer B writes the author where she separates her part from a team's.",
+      "relation": "same",
+      "guidance": "This is the largest measured difference among the three, and between them and Hang's earlier dissertation draft. We, our, and us appear 6.7 times per 1,000 words in Writer A, 18.0 in Writer B, and 25.7 in Writer C. Hang's October 12 draft had 0.0, reflecting an earlier dissertation rule that has since been removed. Writer A's abstract, introduction, chapter abstracts, and summaries are largely impersonal, with this work, the model, and passive verbs as subjects, while we appears inside the study sections. Writer B and Writer C use we throughout, also for work by the single author. Writer C changes to I in the final chapter for her own plans. Writer B writes the author where she separates her part from a team's.",
       "forms": [
-        "[Topic] is formalized as [problem] in which [description].",
-        "This work presents [approach] that includes [parts].",
-        "[Algorithm] is validated in [study], and it is shown that [result]."
+        "In this work, we formalize [topic] as [problem] in which [description].",
+        "In this work, we develop [approach] and contribute [parts].",
+        "We validate [algorithm] in [study] and show that [result]."
       ],
-      "in_hangs_dissertation": "Hang's dissertation is impersonal by default and that decision stands. Writer A's dissertation shows the same voice in the framing parts, so a committee member's own writing supports it. Since all three use we in study sections, a remaining we in a procedure would not look unusual to these readers. It is still replaced under Hang's own rule.",
+      "in_hangs_dissertation": "Hang's reference now prefers active voice with we for the authors' actions and no longer replaces we with passive voice or impersonal subjects. Writer B and Writer C use we throughout, and all three use we in study sections, so active first-person prose fits these readers as well. The zero count in the table reflects Hang's earlier October 12 draft before that rule was removed.",
       "related_in_hangs_reference": [
-        "Impersonal dissertation voice"
+        "Active voice and matching subjects"
       ],
       "examples": [
         {
@@ -1088,7 +1088,7 @@
       "relation": "same",
       "guidance": "A null result is reported as something the analysis did not find, and the sentence does not claim that the conditions are equal. Writer A writes we did not find significant differences and this trend did not reach statistical significance, and often adds a likely reason. Writer B writes was not significant and there were no significant differences. Writer C reports no significant difference and then says what the result does not mean.",
       "forms": [
-        "No significant difference was found in [measure] between [conditions].",
+        "We did not find a significant difference in [measure] between [conditions].",
         "[Trend with values], however this trend did not reach statistical significance.",
         "This does not mean that [A] is as good as [B]. It shows that [bounded statement]."
       ],
@@ -1149,7 +1149,7 @@
         "[Result with statistic], supporting H[n].",
         "Thus the first part of H[n], [content], is supported, but not [the second part].",
         "These results support H[n], although the evidence for [part] is weaker.",
-        "No support was found for the hypothesis that [content]."
+        "We did not find support for the hypothesis that [content]."
       ],
       "in_hangs_dissertation": "Same practice as Hang's reference. Keep the verdict in the sentence that reports the deciding result, which matches Hang's preference for keeping a result and its interpretation together.",
       "related_in_hangs_reference": [
@@ -1313,7 +1313,7 @@
         "Future work could [action], which would [benefit].",
         "One possible direction for future work is [topic]. Another area of future work is [topic]."
       ],
-      "in_hangs_dissertation": "Hang's reference uses Future work could and One planned step is to, with would for what a planned study does. Writer C's I plan to shows that planned work stated as a plan is accepted in a final chapter, and in Hang's impersonal voice this is one planned step. Write only what Hang's notes say.",
+      "in_hangs_dissertation": "Hang's reference uses Future work could and One planned step is to, with would for what a planned study does. Writer C's I plan to shows that planned work stated as a plan is accepted in a final chapter. Write only what Hang's notes say.",
       "related_in_hangs_reference": [
         "Limitations and future work",
         "Future work drafted from notes"
@@ -1434,9 +1434,9 @@
       "relation": "same",
       "guidance": "A term is defined in its own sentence when it first matters. Writer A writes is defined in this work as and we define, and repeats the definition in the abstract, the introduction, and the chapter that uses it. Writer B writes a plain is sentence. Writer C introduces a new term with which we call and a dash followed by the definition. The defined term is then used without variation.",
       "forms": [
-        "[Term] is defined in this work as [definition].",
+        "We define [term] in this work as [definition].",
         "A [term] is a [category] that [distinguishing property].",
-        "[Description of the new object], which is called [term] in this dissertation."
+        "[Description of the new object], which we call [term]."
       ],
       "in_hangs_dissertation": "Same as Hang's reference, which defines the signal before notation. Writer A's phrase in this work limits the definition to the dissertation, which fits progress and the feedback terms. Writer C's dash can be written as a which clause.",
       "related_in_hangs_reference": [
@@ -1486,9 +1486,9 @@
       "relation": "adds",
       "guidance": "Each writer says what the dissertation does not cover, early and in one or two sentences. Writer B writes we limit the scope of this dissertation to and is out of the scope of this dissertation. Writer A writes is not directly addressed in this work and separates her topic from a neighboring one. Writer C states where a method was shown and where else it could apply. The excluded topic often returns as future work.",
       "forms": [
-        "The scope of this dissertation is limited to [setting or population].",
-        "[Topic] is not directly addressed in this dissertation.",
-        "[Term A] is distinguished from [term B], since [the model] applies only to [condition].",
+        "We limit the scope of this work to [setting or population].",
+        "[Topic] is not directly addressed in this work.",
+        "We distinguish [term A] from [term B], since [the model] applies only to [condition].",
         "Although evaluated in [domain], [method] can be used in [other settings] where [condition]."
       ],
       "in_hangs_dissertation": "Hang's reference has no separate pattern for scope, so this one adds to it. A scope sentence in the Introduction answers a question that a committee member would otherwise ask at the defense. The last form states an expectation and needs could or can be expected to unless it was tested.",
@@ -2137,7 +2137,7 @@
       "relation": "differs",
       "guidance": "Writer A and Writer B write in a formal register throughout. Writer C mixes a formal register with conversational touches, such as contractions, idioms, and questions to the reader. Contractions appear 0.3, 0.2, and 0.9 times per 1,000 words in Writer A, Writer B, and Writer C. All of Writer A's are inside the quoted speech of participants or of the robot, and Writer B has a few of her own. Writer C's idioms include from the get-go and the be-all end-all solution.",
       "forms": [
-        "[Subject] is modeled as [formal description], in which [components].",
+        "We model [subject] as [formal description], in which [components].",
         "This dependency implies that [consequence]."
       ],
       "in_hangs_dissertation": "Hang's reference asks for literal wording, and Hang's draft has no contractions. That is the register of Writer A and Writer B. Writer C's conversational touches are her own voice and are not a model for this dissertation.",
@@ -2620,7 +2620,7 @@
       "guidance": "Tense follows the kind of content. An overview of a chapter is in the present (this chapter presents). A procedure that was carried out is in the past (we conducted, were recruited). A model or algorithm is described in the present (the moderator monitors). A result is in the past, and its interpretation is in the present (this suggests). A summary of a chapter and the final chapter are in the past (this chapter presented, this dissertation presented). Writer A's study discussions state findings in the present with we find that.",
       "forms": [
         "This chapter presents [content].",
-        "[Study] was conducted with [participants].",
+        "We conducted [study] with [participants].",
         "[Method] infers [quantity] from [input].",
         "[Measure] was higher in [condition], which suggests that [interpretation].",
         "This chapter presented [content]."
@@ -2740,7 +2740,7 @@
       "guidance": "A sentence grants a point and then states the main one. The granted point opens the sentence with While, Although, or Even though, and the main clause follows. All three open with While. Writer A and Writer C also use Although, and Writer B uses Even though. The pattern is common where a result is mixed, a method has a limit, or the scope is narrower than the general case.",
       "forms": [
         "While [what was not found], [what was found], suggesting that [interpretation].",
-        "Although [general case], this dissertation focuses on [narrower case].",
+        "Although [general case], we focus on [narrower case].",
         "While [method] enables [benefit], there are several limitations that [consequence]."
       ],
       "in_hangs_dissertation": "Same as Hang's reference, which keeps the focus of the sentence in the second clause. Hang also places while after the main clause for an added contrast.",
@@ -2792,7 +2792,7 @@
       "forms": [
         "[Approach] by [what it does], rather than [the usual alternative].",
         "[Behaviors A and B] should be [treated] jointly, rather than independently of each other.",
-        "Prior work [approach]. By contrast, this chapter [approach]."
+        "Prior work [approach]. By contrast, we [approach]."
       ],
       "in_hangs_dissertation": "Same job as the literal alternative in Hang's reference, which also offers the short form with not and whereas. The usual alternative has to be one that the cited work takes.",
       "related_in_hangs_reference": [
@@ -2900,10 +2900,10 @@
       "relation": "same",
       "guidance": "A sentence that reports a step often begins with its purpose. To and In order to open the sentence, and the action follows as the main clause. All three use this for analysis steps and design decisions, so that each step is read as an answer to a need. Writer A often writes In order to, which Writer B and Writer C rarely use, and all three write To.",
       "forms": [
-        "To [purpose], [the analysis] [action].",
+        "To [purpose], we [action].",
         "In order to [purpose], [method] [operation] if [condition]."
       ],
-      "in_hangs_dissertation": "Same as Hang's reference. In the impersonal voice the main clause takes the analysis, the study, or a passive verb as its subject.",
+      "in_hangs_dissertation": "Same as Hang's reference. Use an active subject such as we, participants, or the method in the main clause.",
       "related_in_hangs_reference": [
         "Purpose attached to an action"
       ],
@@ -3113,7 +3113,7 @@
       "guidance": "A reason that governs the whole sentence is placed first. All three open sentences with Because when a design decision follows from a property of the problem or from an earlier result. Writer A uses it to justify the evaluation domain, Writer B to explain why a second protocol was designed, and Writer C to explain why a class of methods has its form. Writer C more often opens such a sentence with Since.",
       "forms": [
         "Because [property of the problem], [design decision].",
-        "Because [earlier observation], [next study or method] was designed to [purpose]."
+        "Because [earlier observation], we designed [next study or method] to [purpose]."
       ],
       "in_hangs_dissertation": "Hang's reference uses since for a reason and keeps a governing condition attached to its claim. Because at the start of a sentence does the same job and is common in all three.",
       "related_in_hangs_reference": [
@@ -3257,8 +3257,8 @@
       "relation": "same",
       "guidance": "A chapter opening tells the reader what the chapter contains and where it sits. Writer A begins each chapter before the last with a short abstract in italics that says what the chapter presents and, for a study chapter, what was found. A paragraph that places the chapter after the earlier ones follows. Writer B begins with what the chapter presents or with what the previous experiments left open. Writer C begins with the publication note and a figure, then a scene, the problem with existing methods, her argument, and the contributions of the chapter.",
       "forms": [
-        "This chapter introduces [method], in which [one clause]. [Method] is then [instantiated / evaluated] in [study]. The results show that [finding].",
-        "In the [earlier studies], [what was the case]. This chapter examines [what follows from it]."
+        "In this chapter, we introduce [method], in which [one clause], and [instantiate / evaluate] it in [study]. The results show that [finding].",
+        "In the [earlier studies], [what was the case]. In this chapter, we examine [what follows from it]."
       ],
       "in_hangs_dissertation": "Hang's study chapters open with a summary of the study and its findings, followed by where the related work is reviewed and, for the published chapters, where the work appeared. That is Writer A's opening. The summary states the finding and does not only announce the topic.",
       "related_in_hangs_reference": [
@@ -3308,9 +3308,9 @@
       "relation": "same",
       "guidance": "The first paragraphs of a chapter say what the previous chapter established and what this one adds. Writer A writes that the results presented in the previous chapter support a claim and that this chapter builds on those results. Writer B writes that a limitation or a success in the last experiment motivated the next one. Writer C writes what has been assumed so far and why that is not always enough, or that now that one thing has been tested, the next is analyzed.",
       "forms": [
-        "The results presented in [chapter] support [claim]. This chapter builds on those results to [purpose].",
+        "The results presented in [chapter] support [claim]. In this chapter, we build on those results to [purpose].",
         "This limitation motivated [the work in this chapter].",
-        "So far, [assumption]. [Why it does not always hold]. In [chapter], [what is done about it]."
+        "So far, [assumption]. [Why it does not always hold]. In [chapter], we [what is done about it]."
       ],
       "in_hangs_dissertation": "Same as the handoff in Hang's reference, and Hang's chapter connections already follow Writer A. Keep the boundary that the studies used different tasks and participants, so the link is a motivation and not a single pipeline.",
       "related_in_hangs_reference": [
@@ -3367,7 +3367,7 @@
       "relation": "same",
       "guidance": "A chapter ends by saying what it showed and what that provides for the rest of the dissertation. Writer A ends each chapter after the introduction with a section titled Summary, written in the past tense, that restates the method, the study, and the result, and closes with what the results support. Writer B ends the long study chapter with a Summary whose last sentence points to the next chapter, and two later chapters with a Discussion. Writer C ends each chapter with a Discussion that restates the proposal and gives implications and limitations, and it often closes with a sentence that begins with Overall.",
       "forms": [
-        "This chapter presented [content]. [Method] was [instantiated / evaluated] in [study]. [Result]. These results support [claim] and provide a basis for [next step].",
+        "In this chapter, we presented [content] and [instantiated / evaluated] [method] in [study]. [Result]. These results support [claim] and provide a basis for [next step].",
         "The next chapter describes [what follows]."
       ],
       "in_hangs_dissertation": "Hang's study chapters end with a Discussion and a Summary, which is Writer A's structure. Hang's reference says to end with a link to the next chapter only when that chapter addresses the named question.",
@@ -3545,7 +3545,7 @@
       "forms": [
         "This dissertation leverages results in [field] about [topic], and contributes to this area by [contribution].",
         "It is unclear from this work whether [open question].",
-        "Prior work [approach]. This chapter instead [approach], rather than [alternative]."
+        "Prior work [approach]. We instead [approach], rather than [alternative]."
       ],
       "in_hangs_dissertation": "Same as Hang's reference. Hang's structure is Writer A's, with one Background chapter that each study chapter points to. A difference is not by itself an advantage.",
       "related_in_hangs_reference": [

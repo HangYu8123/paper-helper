@@ -27,7 +27,6 @@ Every signal of weight 3 or more is either cited by a pattern or listed at the e
 | [Few colons and semicolons](hangs-writing-style-reference.md#few-colons-and-semicolons) | Sentence style | 74 | 1 instruction, 10 edits, 7 declines, 8 acceptances |
 | [Chapter openings](hangs-writing-style-reference.md#chapter-openings) | Writing style | 66 | 3 instructions, 4 hand edits, 1 edit, 9 declines, 4 acceptances |
 | [A motivation told as a story](hangs-writing-style-reference.md#a-motivation-told-as-a-story) | Talk and film text | 53 | 5 instructions, 2 edits, 4 declines, 4 acceptances, 2 notes |
-| [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject) | Wording preference | 46 | 1 instruction, 2 hand edits, 9 declines, 6 acceptances |
 | [Adding sentences that were not asked for](hangs-writing-style-reference.md#adding-sentences-that-were-not-asked-for) | Writing style | 39 | 3 instructions, 7 declines, 3 acceptances |
 | [Qualifying a result](hangs-writing-style-reference.md#qualifying-a-result) | Wording preference | 37 | 1 instruction, 8 declines, 8 acceptances |
 | [Study overview tables](hangs-writing-style-reference.md#study-overview-tables) | Writing style | 33 | 8 edits, 1 acceptance |
@@ -44,7 +43,6 @@ Every signal of weight 3 or more is either cited by a pattern or listed at the e
 | [Procedural series and enumerations](hangs-writing-style-reference.md#procedural-series-and-enumerations) | Sentence structure | 17 | 2 edits, 3 declines |
 | [The three stage dissertation arc](hangs-writing-style-reference.md#the-three-stage-dissertation-arc) | Storytelling style | 17 | 1 instruction, 1 hand edit, 1 edit, 1 decline, 1 acceptance |
 | [Reporting a difference that was not detected](hangs-writing-style-reference.md#reporting-a-difference-that-was-not-detected) | Wording preference | 15 | 1 instruction, 1 hand edit, 1 edit, 2 acceptances |
-| [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice) | Wording preference | 14 | 1 instruction, 2 edits, 1 acceptance |
 | [Future work and the closing slide in a talk](hangs-writing-style-reference.md#future-work-and-the-closing-slide-in-a-talk) | Talk and film text | 14 | 1 instruction, 5 acceptances, 2 notes |
 | [Teachers and collection settings](hangs-writing-style-reference.md#teachers-and-collection-settings) | Vocabulary | 13 | 1 hand edit, 2 edits, 1 acceptance |
 | [A literal alternative](hangs-writing-style-reference.md#a-literal-alternative) | Sentence structure | 13 | 3 edits, 1 acceptance |
@@ -60,6 +58,7 @@ Every signal of weight 3 or more is either cited by a pattern or listed at the e
 | [Definitions before notation](hangs-writing-style-reference.md#definitions-before-notation) | Sentence structure | 8 | 2 edits |
 | [Research actions](hangs-writing-style-reference.md#research-actions) | Vocabulary | 4 | 1 edit |
 | [Information dimensions](hangs-writing-style-reference.md#information-dimensions) | Vocabulary | 4 | 1 edit |
+| [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects) | Wording preference | 4 | 1 edit |
 | [Contribution statements](hangs-writing-style-reference.md#contribution-statements) | Wording preference | 4 | 4 acceptances |
 | [Describing human teaching without blame](hangs-writing-style-reference.md#describing-human-teaching-without-blame) | Writing style | 4 | 1 edit |
 | [Observation interpretation and explanation](hangs-writing-style-reference.md#observation-interpretation-and-explanation) | Writing style | 4 | 1 edit |
@@ -108,7 +107,7 @@ Impersonal voice. October 11, 2026, 15:39 UTC, dissertation, session `ad821a57`.
 
 > in our work -> in this work, we conducted a study -> a study was conducted,  we found that xx in results -> results suggested that, our intuition is -> the intuition is, our final step is -> the final step is
 
-Used in: [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### HI-04
 
@@ -148,7 +147,7 @@ This chapter. October 14, 2026, 13:59 UTC, dissertation, session `7c56002b`. Wei
 
 > "this chapter" has been used so many times, propose replacement suggestions.
 
-Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### HI-09
 
@@ -594,7 +593,7 @@ This chapter measures how inconsistent scalar feedback actually is, and examines
 
 The summary sentences after the stage sentence were removed, and the paper's first sentences about interactive reinforcement learning moved up. Hang also made the change of TC-501 in the review of this chapter by hand, with This chapter kept as the subject.
 
-Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### HE-09
 
@@ -626,7 +625,7 @@ The results presented in \autoref{ch:steady} show that the inconsistency of scal
 
 TC-602 had proposed These results motivate the design of a signal. Hang kept This chapter and moved in the sentence of the paper that characterizes progress.
 
-Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### HE-10
 
@@ -852,7 +851,7 @@ Accepted suggestions without a note are in the record of each review and are not
 
 ### Chapter 8 writing improvement review
 
-- [DW-06](reviews/discussion-writing-review.md#dw-06) · accepted with Hang's edit · weight 4 · "by two routes". Used in: [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice), [Literal wording](hangs-writing-style-reference.md#literal-wording), [Complete clauses in place of elliptical endings](hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings).
+- [DW-06](reviews/discussion-writing-review.md#dw-06) · accepted with Hang's edit · weight 4 · "by two routes". Used in: [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects), [Literal wording](hangs-writing-style-reference.md#literal-wording), [Complete clauses in place of elliptical endings](hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings).
 - [DW-07](reviews/discussion-writing-review.md#dw-07) · accepted with Hang's edit · weight 4 · Two studies, two sentences. Used in: [Numbers and measured comparisons](hangs-writing-style-reference.md#numbers-and-measured-comparisons), [One main job and varied sentence length](hangs-writing-style-reference.md#one-main-job-and-varied-sentence-length).
 - [DW-08](reviews/discussion-writing-review.md#dw-08) · declined · weight 3 · "while retaining" had no subject. Used in: [Concession with while](hangs-writing-style-reference.md#concession-with-while).
 - [DW-11](reviews/discussion-writing-review.md#dw-11) · accepted with Hang's edit · weight 4 · "Its margin" names PHIRL. Used in: [Numbers and measured comparisons](hangs-writing-style-reference.md#numbers-and-measured-comparisons), [Known information leading to new information](hangs-writing-style-reference.md#known-information-leading-to-new-information).
@@ -861,7 +860,7 @@ Accepted suggestions without a note are in the record of each review and are not
 - [DW-16](reviews/discussion-writing-review.md#dw-16) · accepted with Hang's edit · weight 4 · "account for a design choice". Used in: [Few colons and semicolons](hangs-writing-style-reference.md#few-colons-and-semicolons), [Discussion synthesis and its boundary](hangs-writing-style-reference.md#discussion-synthesis-and-its-boundary).
 - [DW-18](reviews/discussion-writing-review.md#dw-18) · accepted with Hang's edit · weight 4 · "who is unsure" is not measured. Used in: [Describing human teaching without blame](hangs-writing-style-reference.md#describing-human-teaching-without-blame), [Few colons and semicolons](hangs-writing-style-reference.md#few-colons-and-semicolons), [A literal alternative](hangs-writing-style-reference.md#a-literal-alternative), [Local reasons and governing conditions](hangs-writing-style-reference.md#local-reasons-and-governing-conditions).
 - [DW-19](reviews/discussion-writing-review.md#dw-19) · accepted with Hang's edit · weight 4 · Three jobs in one sentence. Used in: [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations), [One main job and varied sentence length](hangs-writing-style-reference.md#one-main-job-and-varied-sentence-length), [Connectors with a clear job](hangs-writing-style-reference.md#connectors-with-a-clear-job), [Known information leading to new information](hangs-writing-style-reference.md#known-information-leading-to-new-information).
-- [DW-20](reviews/discussion-writing-review.md#dw-20) · accepted with Hang's edit · weight 4 · A chapter cannot collect or find. Used in: [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice), [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations), [Known information leading to new information](hangs-writing-style-reference.md#known-information-leading-to-new-information).
+- [DW-20](reviews/discussion-writing-review.md#dw-20) · accepted with Hang's edit · weight 4 · A chapter cannot collect or find. Used in: [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations), [Known information leading to new information](hangs-writing-style-reference.md#known-information-leading-to-new-information).
 - [DW-22](reviews/discussion-writing-review.md#dw-22) · accepted with Hang's edit · weight 4 · Spell out VLM. Used in: [Concession with while](hangs-writing-style-reference.md#concession-with-while), [Definitions before notation](hangs-writing-style-reference.md#definitions-before-notation), [Complete clauses in place of elliptical endings](hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings).
 - [DW-23](reviews/discussion-writing-review.md#dw-23) · accepted with Hang's edit · weight 4 · "link by link". Used in: [Literal wording](hangs-writing-style-reference.md#literal-wording), [A literal alternative](hangs-writing-style-reference.md#a-literal-alternative).
 - [DW-25](reviews/discussion-writing-review.md#dw-25) · declined · weight 3 · The two groups of future work. Used in: [Procedural series and enumerations](hangs-writing-style-reference.md#procedural-series-and-enumerations), [Correcting a sentence without rewording it](hangs-writing-style-reference.md#correcting-a-sentence-without-rewording-it).
@@ -893,7 +892,7 @@ Accepted suggestions without a note are in the record of each review and are not
 - [CP-02](reviews/connection-paragraph-review.md#cp-02) · declined · weight 3 · "The preceding chapters" in Chapter 1. Not used in a pattern: Fact, logic, equation, or caption corrections that Hang declined. They are kept so that the same correction is not offered again without new information.
 - [CP-04](reviews/connection-paragraph-review.md#cp-04) · declined · weight 5 · Capital letter at the start of a list item. Hang's note: “ignore this one”. Not used in a pattern: Superseded by another suggestion on the same text, which Hang decided instead.
 - [CP-06](reviews/connection-paragraph-review.md#cp-06) · declined · weight 3 · A link from the summary of Chapter 2 to the chapters that follow. Used in: [A roadmap with actual content](hangs-writing-style-reference.md#a-roadmap-with-actual-content), [Adding sentences that were not asked for](hangs-writing-style-reference.md#adding-sentences-that-were-not-asked-for).
-- [CP-08](reviews/connection-paragraph-review.md#cp-08) · declined · weight 3 · The results as the subject of "showed". Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+- [CP-08](reviews/connection-paragraph-review.md#cp-08) · declined · weight 3 · The results as the subject of "showed". Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 - [CP-14](reviews/connection-paragraph-review.md#cp-14) · accepted with Hang's edit · weight 4 · What the earlier chapters found, as the reason for a new signal. Used in: [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations), [Few colons and semicolons](hangs-writing-style-reference.md#few-colons-and-semicolons).
 - [CP-17](reviews/connection-paragraph-review.md#cp-17) · accepted with Hang's edit · weight 4 · The result that the next chapter builds on. Used in: [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations).
 - [CP-18](reviews/connection-paragraph-review.md#cp-18) · declined · weight 3 · The two results that PHIRL builds on. Used in: [Procedural series and enumerations](hangs-writing-style-reference.md#procedural-series-and-enumerations).
@@ -961,15 +960,15 @@ Accepted suggestions without a note are in the record of each review and are not
 ### Fewer "this chapter"
 
 - [TC-301](reviews/this-chapter-review.md#tc-301) · declined · weight 3 · drop. Used in: [Correcting a sentence without rewording it](hangs-writing-style-reference.md#correcting-a-sentence-without-rewording-it).
-- [TC-305](reviews/this-chapter-review.md#tc-305) · declined · weight 3 · subject. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-401](reviews/this-chapter-review.md#tc-401) · declined · weight 3 · subject. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-403](reviews/this-chapter-review.md#tc-403) · declined · weight 3 · drop. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-404](reviews/this-chapter-review.md#tc-404) · declined · weight 3 · subject. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+- [TC-305](reviews/this-chapter-review.md#tc-305) · declined · weight 3 · subject. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-401](reviews/this-chapter-review.md#tc-401) · declined · weight 3 · subject. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-403](reviews/this-chapter-review.md#tc-403) · declined · weight 3 · drop. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-404](reviews/this-chapter-review.md#tc-404) · declined · weight 3 · subject. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 - [TC-405](reviews/this-chapter-review.md#tc-405) · declined · weight 3 · delete. Used in: [Chapter openings](hangs-writing-style-reference.md#chapter-openings).
-- [TC-406](reviews/this-chapter-review.md#tc-406) · declined · weight 3 · drop. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-408](reviews/this-chapter-review.md#tc-408) · declined · weight 3 · drop. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-412](reviews/this-chapter-review.md#tc-412) · declined · weight 3 · pointer. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
-- [TC-413](reviews/this-chapter-review.md#tc-413) · declined · weight 3 · subject. Used in: [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject).
+- [TC-406](reviews/this-chapter-review.md#tc-406) · declined · weight 3 · drop. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-408](reviews/this-chapter-review.md#tc-408) · declined · weight 3 · drop. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-412](reviews/this-chapter-review.md#tc-412) · declined · weight 3 · pointer. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
+- [TC-413](reviews/this-chapter-review.md#tc-413) · declined · weight 3 · subject. Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### Original paper titles and PHIRL submission status
 
@@ -1079,3 +1078,4 @@ Each of these carries weight but does not bear on wording, or is already covered
 - Content requests in Hang's notes or edits, about citations and the publication status rather than wording. [OA-903](reviews/overall-assessment-review.md#oa-903), [PT-007](reviews/paper-title-status-review.md#pt-007).
 - Decisions about slide structure, figures, pictures, and animation, which the slide guidelines of the talk cover. [M03](reviews/full-talk-migration.md#m03), [M04](reviews/full-talk-migration.md#m04), [M06](reviews/full-talk-migration.md#m06), [M07](reviews/full-talk-migration.md#m07), [M08](reviews/full-talk-migration.md#m08), [M10](reviews/full-talk-migration.md#m10), [M15](reviews/full-talk-migration.md#m15), [M16](reviews/full-talk-migration.md#m16), [M17](reviews/full-talk-migration.md#m17), [V04](reviews/full-talk-review-20261019.md#v04), [SL-R01](reviews/full-talk-slides45-68.md#sl-r01), [PN-R01b](reviews/full-talk-pre-notes.md#pn-r01b), [PN-R02](reviews/full-talk-pre-notes.md#pn-r02), [PN-R04a](reviews/full-talk-pre-notes.md#pn-r04a), [PN-R04b](reviews/full-talk-pre-notes.md#pn-r04b), [PN-R06](reviews/full-talk-pre-notes.md#pn-r06), [PN-R10](reviews/full-talk-pre-notes.md#pn-r10).
 - A flag about the rights to an image, not wording. [S04](reviews/full-talk-review-20261019.md#s04).
+- Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we. [HI-03](preference-signals.md#hi-03), [HI-08](preference-signals.md#hi-08), [HE-08](preference-signals.md#he-08), [HE-09](preference-signals.md#he-09), [TC-305](reviews/this-chapter-review.md#tc-305), [TC-401](reviews/this-chapter-review.md#tc-401), [TC-403](reviews/this-chapter-review.md#tc-403), [TC-404](reviews/this-chapter-review.md#tc-404), [TC-408](reviews/this-chapter-review.md#tc-408), [TC-406](reviews/this-chapter-review.md#tc-406), [TC-413](reviews/this-chapter-review.md#tc-413), [TC-412](reviews/this-chapter-review.md#tc-412), [CP-08](reviews/connection-paragraph-review.md#cp-08).

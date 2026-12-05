@@ -161,7 +161,7 @@ The results of the second stage indicate that it can act at different points in 
 
 Note written with the suggestion: Style reference, "Literal wording", which names "by two routes". "in two ways" is the wording of Chapter 9 ("mitigated it in two ways"). The results indicate the answer, so they are the subject.
 
-Used in: [Impersonal dissertation voice](../hangs-writing-style-reference.md#impersonal-dissertation-voice), [Literal wording](../hangs-writing-style-reference.md#literal-wording), [Complete clauses in place of elliptical endings](../hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings).
+Used in: [Active voice and matching subjects](../hangs-writing-style-reference.md#active-voice-and-matching-subjects), [Literal wording](../hangs-writing-style-reference.md#literal-wording), [Complete clauses in place of elliptical endings](../hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings).
 
 ### DW-07
 
@@ -528,7 +528,7 @@ In \autoref{ch:progress}, \textit{progress} was collected on a segment of a traj
 
 Note written with the suggestion: Style reference, "Impersonal dissertation voice": avoid giving collection and observations to something that cannot perform them. The chapter was the subject of "collected" and "found". The tense tags around this sentence are replaced by the style tags.
 
-Used in: [Impersonal dissertation voice](../hangs-writing-style-reference.md#impersonal-dissertation-voice), [Reporting findings and interpretations](../hangs-writing-style-reference.md#reporting-findings-and-interpretations), [Known information leading to new information](../hangs-writing-style-reference.md#known-information-leading-to-new-information).
+Used in: [Reporting findings and interpretations](../hangs-writing-style-reference.md#reporting-findings-and-interpretations), [Known information leading to new information](../hangs-writing-style-reference.md#known-information-leading-to-new-information).
 
 ### DW-21
 

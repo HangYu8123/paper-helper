@@ -15,7 +15,7 @@ It uses other skills of the same collection, shared with the `review-paper` skil
 
 | Skill | Needed | Use |
 | --- | --- | --- |
-| `writing-style` | Yes | Hang's writing style reference, for wording in every session, and the rest of its references for the cases listed under "Writing tone and wording" |
+| `writing-style` | Yes | The compact general-paper guide (`writing-style-guide.md`) and `field-conventions.md` for wording in every session, and its evidence archives (`writing_style_ref/`, `committee_style_ref/`) only for the cases listed under "Writing tone and wording" |
 | `html-templates` | Yes | The editing template for proposed revisions, and the review template for a mock reviewer report |
 | `writing-vocabulary` | No | The author's vocabulary, read before proposing wording |
 | `review-paper` | Installed with it | Its claim checks and helpers, for the technical audit and for PDF text |
@@ -26,9 +26,10 @@ Below, `<html-templates>`, `<find-sota-papers>`, `<writing-vocabulary>`, and `<w
 | Resource | Location | When to use it |
 | --- | --- | --- |
 | Advisor's guide | [references/advisor-guide.md](references/advisor-guide.md) | Every session |
-| Hang's writing style reference | `<writing-style>/writing_style_ref/hangs-writing-style-reference.md` | Every session, for wording: its opening and Quick reference, then entries by heading |
+| Writing style guide | `<writing-style>/writing-style-guide.md` | Every session (default read for wording, plain tone vs. story, clarity for readers outside the subfield, anti-AI rules, and minimal edits) |
+| Field conventions | `<writing-style>/field-conventions.md` | Theses, long papers, or field norms |
 | Vocabulary | `<writing-vocabulary>/vocabulary.md` | Before proposing wording, when the skill is installed |
-| Review records and the committee reference | `<writing-style>/writing_style_ref/` and `<writing-style>/committee_style_ref/` | Only in the cases listed under "Writing tone and wording" |
+| Full style archives | `<writing-style>/writing_style_ref/` and `<writing-style>/committee_style_ref/` | Only in the cases listed under "Writing tone and wording" |
 | Editing template | `<html-templates>/edit_template/` | Proposed revisions to a source file |
 | Review template | `<html-templates>/review_template/` | A mock reviewer report |
 | Review checker and format example | `review-tools/` | With the review template |
@@ -51,13 +52,13 @@ The advisor's full guidance is in [references/advisor-guide.md](references/advis
 
 ## Writing tone and wording
 
-Hang's writing style reference, in the `writing-style` skill, is the style source for ordinary reviews. Before proposing wording, read [references/writing-style-integration.md](references/writing-style-integration.md) and, in Hang's reference (`<writing-style>/writing_style_ref/hangs-writing-style-reference.md`), the opening through the Quick reference and "Correcting a sentence without rewording it". Look up its other patterns by heading for the kind of sentence at hand. When the `writing-vocabulary` skill is installed, read its `vocabulary.md` first and use it for word choice; without it, use the Vocabulary patterns of Hang's reference and the paper's own definitions. Use the committee reference (`<writing-style>/committee_style_ref/committee-writing-style-reference.md`) for the structure of a long document.
+The compact general-paper guide `<writing-style>/writing-style-guide.md` is the default style source for ordinary reviews. Before proposing wording, read [references/writing-style-integration.md](references/writing-style-integration.md) and `<writing-style>/writing-style-guide.md` (especially Core philosophy, Quick reference, Voice, Direct subjects without nominalized filler, Writing for a reader outside the subfield, A plain tone with the story in a few places, Words to avoid, and Section 7 "Editing someone else's text"). When the `writing-vocabulary` skill is installed, consult its `vocabulary.md` (alongside `research/domain_vocabulary.json` for papers outside robot learning and HRI). Use `<writing-style>/field-conventions.md` for theses or long-document norms.
 
-The rest of the `writing-style` skill is large. Open it only when the opening and the patterns looked up by heading are not enough:
+The evidence archives inside `writing-style` (`writing_style_ref/` and `committee_style_ref/`) are large. Open them only when `<writing-style>/writing-style-guide.md` is not enough:
 
 - a sentence may have been reviewed before, or the author disputes a wording choice: the review decisions (`<writing-style>/writing_style_ref/review-decisions.md`) and the record they link;
-- a pattern states a rule but you need the evidence or examples behind it to apply it to an unusual case;
-- committee-facing clarity, study reporting, or a thesis chapter: the committee reference (`<writing-style>/committee_style_ref/committee-writing-style-reference.md`);
+- a rule needs the weighted evidence or full paper examples behind it: search `<writing-style>/writing_style_ref/hangs-writing-style-reference.md` by heading;
+- exact dissertation quotations for committee-facing clarity, study reporting, or a thesis chapter: `<writing-style>/committee_style_ref/committee-writing-style-reference.md`;
 - the author or advisor asks for them.
 
 Search them by heading or pattern name and read only the entries you need. Do not load a whole library, evidence file, or source text.
@@ -65,11 +66,11 @@ Search them by heading or pattern name and read only the entries you need. Do no
 Use the sources for different decisions:
 
 - **Review method and substance:** this workflow and the advisor's guide remain the foundation. Address the argument before mechanical wording.
-- **Everyday writing choices:** the Quick reference and patterns of Hang's reference provide direct, active, concrete wording, stable terms, scoped claims, and minimal edits. Prefer active voice (using `we` for the authors' actions, such as "We build a framework" rather than "A framework is built") and use passive voice sparingly in general papers; the impersonal dissertation voice and chapter, slide, and film patterns govern those genres only.
-- **Author preferences and disputed wording:** use Hang's full reference and its linked decisions to understand what was requested, changed, or declined. Do not turn a past choice about one passage into a universal substitution.
-- **Reader expectations and long documents:** use the committee reference and the field conventions as observations of published writing, not instructions from the committee about this draft. Do not impose dissertation structure or impersonal/passive voice on a conference or journal paper.
+- **Everyday writing choices:** `<writing-style>/writing-style-guide.md` provides direct, active, concrete wording, plain tone vs. story balance, clarity for readers outside the subfield, anti-AI-slop rules, nominalized-frame avoidance, stable terms, scoped claims, and minimal edits. Prefer active voice (using `we` for the authors' actions, such as "We build a framework" rather than "A framework is built" or "This paper builds a framework") and use passive voice sparingly; the old dissertation rule preferring passive voice or impersonal subjects over `we` has been removed, and chapter, slide, and film structure patterns govern those genres only.
+- **Author preferences and disputed wording:** use `<writing-style>/writing_style_ref/hangs-writing-style-reference.md` and its linked decisions to understand what was requested, changed, or declined. Do not turn a past choice about one passage into a universal substitution.
+- **Reader expectations and long documents:** use `<writing-style>/field-conventions.md` (and the committee reference if exact quotations are needed) as observations of published writing, not instructions from the committee about this draft. Do not impose dissertation structure or unnecessary passive or impersonal voice.
 
-Current user instructions and the passage's facts, data, and definitions take priority. For style conflicts, direct evidence of Hang's choices takes priority over paper examples, then committee examples, except that dissertation-only impersonal choices apply only to dissertations. Keep the paper's established voice unless a change is requested. Hang's own dissertation is impersonal, but general papers default to active voice and field dissertations use `we`, so the impersonal voice is not a default for a paper or a student's thesis. Preserve a different student's terminology and voice while using these sources to improve clarity.
+Current user instructions and the passage's facts, data, and definitions take priority. For style conflicts, direct evidence of Hang's choices takes priority over paper examples, then committee examples, except that older dissertation review records replacing `we` with passive voice or `this chapter` are kept only as archive and are no longer active rules. Keep the paper's established voice unless a change is requested, preferring active voice with `we` for the authors' actions and concrete active subjects for methods, participants, and results. Preserve a different student's terminology and voice while using these sources to improve clarity.
 
 Keep quotations from the student's source exact, even when they contain wording or punctuation the style guide would change. Apply the style guidance to proposals and explanations. Keep a spelling or grammar correction separate from optional rewording and from any change of claim. Check earlier decisions before proposing the same change again.
 
@@ -103,7 +104,7 @@ Whichever you use, keep your own record of each proposal's id, original, revisio
 Read `<edit-template>/README.md` before writing the first items. It specifies `items.txt`, the page, the decision batches, and the apply step. The template was written for Hang's dissertation, so adapt its paths as follows. Its scripts run on Python 3.8 or newer.
 
 1. **Create one review folder per session** inside the paper's root folder, for example `<paper root>/waiting_for_review/<name>/`, where `<name>` uses letters, digits, and hyphens (such as `intro-review-20261107`). The folder name is the review's id.
-2. **Write `items.txt`.** Under `@review`, give `title: Review: <paper title>` and a one-sentence `description:`. Add `markers: no` unless the paper defines a `\hang` macro and the student wants each applied change tagged. Record the student's request word for word as `@request R1`. For each proposal, write an `@item` with a stable id (such as `INTRO-001`), a `type:` naming the kind of change (`argument`, `signposting`, `paragraph`, `length`, `sentence`, `wording`, `figure`, or `mechanical`), the `file:` relative to the paper root, `request:`, a `note:` that gives the reason in one or two sentences and names the principle (such as "Advisor guide, Introduction" or "Portable guide, Correct without rewording"), and the `--- original` and `--- revised` blocks. Copy the original exactly from the source, enough of it to occur once in the file. Use `--- anchor` with `--- revised` for an insertion, and `--- original` alone for a cut.
+2. **Write `items.txt`.** Under `@review`, give `title: Review: <paper title>` and a one-sentence `description:`. Add `markers: no` unless the paper defines a `\hang` macro and the student wants each applied change tagged. Record the student's request word for word as `@request R1`. For each proposal, write an `@item` with a stable id (such as `INTRO-001`), a `type:` naming the kind of change (`argument`, `signposting`, `paragraph`, `length`, `sentence`, `wording`, `figure`, or `mechanical`), the `file:` relative to the paper root, `request:`, a `note:` that gives the reason in one or two sentences and names the principle (such as "Advisor guide, Introduction" or "Writing style guide, Correct without rewording"), and the `--- original` and `--- revised` blocks. Copy the original exactly from the source, enough of it to occur once in the file. Use `--- anchor` with `--- revised` for an insertion, and `--- original` alone for a cut.
 3. **Build:**
    ```bash
    python <edit-template>/build_review.py <paper root>/waiting_for_review/<name> --root <paper root>

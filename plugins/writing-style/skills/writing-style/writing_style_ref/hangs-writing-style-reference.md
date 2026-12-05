@@ -2,11 +2,11 @@
 
 Use this reference when drafting or revising research papers, dissertations, talks, and films in Hang Yu's writing style. The voice is direct, concrete, and explanatory. State what the authors or method do, what was found, and what the finding means. Explain methods through their operations, keep scientific terms stable, and make claim strength match the evidence.
 
-**Voice depends on the document.** For general research papers (conference, journal, or workshop papers), prefer **active voice** and use passive voice sparingly. Name the actor directly, using `we` for what the authors build, design, conduct, collect, evaluate, or find (for example, *We build a framework* rather than *A framework is built*, and *We conducted a study* rather than *A study was conducted*), and using the method, participants, analysis, or results as active subjects for their own operations and outcomes (*the method infers*, *participants provided*, *the results show*). Use passive voice only when the object or procedure genuinely needs focus or the actor is unimportant, not as a habit to avoid `we`. Reserve the impersonal dissertation voice (`this dissertation`, `this chapter`, and procedural passives) for a dissertation or thesis, or when impersonal prose is explicitly requested.
+**Voice.** Prefer **active voice** and use passive voice sparingly. Name the actor directly, using `we` for what the authors build, design, conduct, collect, propose, evaluate, or find (for example, *We build a framework* rather than *A framework is built*, *We conducted a study* rather than *A study was conducted*, and *We propose [method]* rather than *This chapter proposes [method]*), and using the method, participants, analysis, or results as active subjects for their own operations and outcomes (*the method infers*, *participants provided*, *the results show*). Keep an algorithm or method (not `we`) as the subject of its own runtime computations. Use passive voice only when the object or procedure genuinely needs focus or the actor is unimportant, never as a rule to avoid `we`. The earlier dissertation rule that preferred passive voice or impersonal subjects (such as `this dissertation`, `this chapter`, or `the analysis`) over `we` has been removed.
 
-The reference was originally built around Hang's dissertation, talk, film, and published papers, so it rests on two kinds of evidence. Paper examples show how Hang's published manuscripts are written, including their active first-person paper voice. Evidence from Hang shows what Hang asked for, edited, declined, or accepted during the dissertation and talk reviews, from Hang's messages, Hang's own edits of the chapters and slides, and 679 decisions in 16 reviews, 496 of them made by Hang. Evidence from Hang takes priority on wording, claim strength, punctuation, and minimal editing, while dissertation-only choices (the impersonal voice, chapter openings, and `This chapter` as the subject) apply only to dissertations.
+The reference was originally built around Hang's dissertation, talk, film, and published papers, so it rests on two kinds of evidence. Paper examples show how Hang's published manuscripts are written, including their active first-person voice. Evidence from Hang shows what Hang asked for, edited, declined, or accepted during the dissertation and talk reviews, from Hang's messages, Hang's own edits of the chapters and slides, and 679 decisions in 16 reviews, 496 of them made by Hang. Evidence from Hang takes priority on wording, claim strength, punctuation, and minimal editing, except that historical dissertation review records replacing `we` with passive voice or `This chapter` are kept only as archive and are no longer active rules.
 
-Current instructions and the meaning, data, and definitions of the passage take priority over a reusable form. Square brackets mark slots to fill. Forms in this guide are reusable wording, not empirical findings. Paper examples retain source wording. Their older terminology, stronger claims, and heavier punctuation do not override the guidance, whereas their active first-person voice fits general papers and is adapted to impersonal voice only in a dissertation.
+Current instructions and the meaning, data, and definitions of the passage take priority over a reusable form. Square brackets mark slots to fill. Forms in this guide are reusable wording, not empirical findings. Paper examples retain source wording. Their older terminology, stronger claims, and heavier punctuation do not override the guidance, whereas their active first-person voice is the default.
 
 ## How the evidence is weighted
 
@@ -28,16 +28,16 @@ Hang asked for declines, notes, and edits to count for more than acceptances. Ea
 
 The weight after each item is the total weight of the evidence that the patterns behind it cite.
 
-1. Prefer active voice in general papers and use passive voice sparingly. Name the actor directly with a concrete verb, using we for the authors' actions (such as we build a framework, we conducted a study, or we evaluate the method, rather than a framework is built or a study was conducted) and active subjects for people, methods, and results (participants provided, the method infers, the analysis found). Reserve the impersonal dissertation voice for a dissertation. (weight 20)
+1. Prefer active voice and use passive voice sparingly. Name the actor directly with a concrete verb, using we for the authors' actions (such as we build a framework, we conducted a study, we propose, or we evaluate the method, rather than a framework is built, a study was conducted, or starting with this chapter or this paper to avoid we) and active subjects for people, methods, and results (participants provided, the method infers, the results show). (weight 10)
 2. Use binary evaluative feedback, scalar evaluative feedback, and *progress* consistently. Keep human annotations distinct from learned rewards and policies, and keep the definitions Hang wrote. (weight 21)
 3. Describe progress through the degree of task completion. Keep scale endpoints tied to the particular study and definition. (weight 21)
 4. Report observations directly, interpretations with appropriate qualification, and untested explanations as possibilities. Keep the reporting frame of a result, such as Results indicate that. Hang writes both which suggests that and suggesting that. (weight 21)
-5. Give the measure, baseline, condition, and relevant uncertainty together. Finding no significant difference (such as we did not detect a significant difference, or in a dissertation, no significant difference was detected) does not mean the two conditions are equivalent. (weight 27)
+5. Give the measure, baseline, condition, and relevant uncertainty together. Finding no significant difference (such as we did not detect a significant difference) does not mean the two conditions are equivalent. (weight 27)
 6. Qualify a result when the sentence misstates the evidence, such as a no-difference claim, an unmeasured intention, or a guarantee. Ask before removing significantly from a result the chapter tests, or adding a caveat sentence. (weight 45)
 7. Describe imperfect signals and actions precisely. Explain human or interface constraints without attributing unmeasured motives or blame. (weight 5)
 8. Give each sentence one main job and keep a governing condition attached. Split two findings or two studies into two sentences. Keep together a result and the which clause that interprets it, a chain joined by but, and a numbered list of questions or findings. (weight 37)
 9. Define the signal or quantity before formal notation. Explain the intuition before the method's operations and evaluation. (weight 8)
-10. In a dissertation, open a research chapter with its stage sentence and then its own introduction, from the gap to the findings, ending with the related work and the published version, and keep This chapter as the subject of argues, asks, analyzes, defines, measures, and builds on. (weight 112)
+10. In a dissertation, open a research chapter with its stage sentence and then its own introduction, from the gap to the findings, ending with the related work and the published version. (weight 66)
 11. In a dissertation, connect chapters through questions and contributions while preserving differences in tasks, participants, scales, and evaluations, and name the stages modeling, mitigating, and leveraging. (weight 26)
 12. Use few colons and semicolons. State the relation in words with which, since, because, such as, or whereas, or start a new sentence. Keep a colon before a numbered list, after The key intuition is that, before the clause that spells out a named property, and before a quotation. Replace em dashes. (weight 74)
 13. Write complete clauses. Give a comparison its own subject and verb instead of ending on did, does not, or so. (weight 12)
@@ -67,7 +67,6 @@ Hang asked to update the reference from every writing suggestion and change in `
 
 **New patterns**
 
-- [This chapter as the subject](#this-chapter-as-the-subject) (Wording preference), weight 46
 - [Chapter openings](#chapter-openings) (Writing style), weight 66
 - [Qualifying a result](#qualifying-a-result) (Wording preference), weight 37
 - [Study overview tables](#study-overview-tables) (Writing style), weight 33
@@ -80,7 +79,7 @@ Hang asked to update the reference from every writing suggestion and change in `
 **Revised patterns**
 
 - [Teachers and collection settings](#teachers-and-collection-settings). Adds non-expert in participant descriptions and non-lab settings for the studies as a whole.
-- [Impersonal dissertation voice](#impersonal-dissertation-voice). Points to This chapter as the subject, and cites Hang's instruction on the impersonal voice.
+- [Active voice and matching subjects](#active-voice-and-matching-subjects). Matches the subject to the actual actor. On December 4, 2026, replaced the dissertation impersonal-voice rule with active voice and we.
 - [Reporting findings and interpretations](#reporting-findings-and-interpretations). Suggesting that is Hang's form as well as which suggests that. Associated with for an association.
 - [Reporting a difference that was not detected](#reporting-a-difference-that-was-not-detected). Hang's own wording of September 26, and three more no-difference claims changed the same way.
 - [Numbers and measured comparisons](#numbers-and-measured-comparisons). Corrections that made a number agree with its chapter were accepted.
@@ -115,7 +114,6 @@ Use non-experts for the general population, participants inside a study, demonst
 - We collected demonstrations from [group] during [task] in [setting].
 - Participants then annotated their own demonstrations.
 - [Group] provided the annotations.
-- Dissertation only: Demonstrations were collected from [group] during [task] in [setting].
 
 **Keep the meaning.** Non-expert describes relevant experience, not personal ability. Do not assume that demonstrators and annotators were the same people. Use provide or give for teaching, not supply. Collect data from participants, and do not write collect participants. Public space and online recruitment are distinct settings. Hang adds non-expert where a table describes participants, and writes non-lab settings for where the studies of the dissertation as a whole took place.
 
@@ -175,7 +173,7 @@ Use binary evaluative feedback and scalar evaluative feedback when introducing t
 
 ### Research actions
 
-Choose the verb by the work performed, and prefer active voice in general papers. Build or develop a framework or system, investigate or examine a question, characterize a signal or pattern, design a study or instrument, recruit participants, collect data, annotate demonstrations, analyze a relationship, evaluate performance, and validate a design through a stated check. Propose, present, and introduce identify a contribution without claiming an outcome. Describe names a direction without promising a formal definition.
+Choose the verb by the work performed, and prefer active voice. Build or develop a framework or system, investigate or examine a question, characterize a signal or pattern, design a study or instrument, recruit participants, collect data, annotate demonstrations, analyze a relationship, evaluate performance, and validate a design through a stated check. Propose, present, and introduce identify a contribution without claiming an outcome. Describe names a direction without promising a formal definition.
 
 **Reusable forms**
 
@@ -183,7 +181,6 @@ Choose the verb by the work performed, and prefer active voice in general papers
 - We investigate how [factor] is associated with [teaching pattern].
 - We conducted a [study type] to examine [question].
 - We evaluated [method] on [tasks] against [baselines].
-- Dissertation only: This chapter investigates how [factor] is associated with [teaching pattern].
 
 **Keep the meaning.** Investigate does not establish an effect, and evaluate does not say whether the outcome was favorable. Do not replace an open research question with demonstrate or prove. Formalize promises a formal definition, so use it only where one follows.
 
@@ -356,38 +353,34 @@ Hang changed or confirmed these words while editing the Chapter 8 suggestions. W
 
 ## Wording preference
 
-### Impersonal dissertation voice
+### Active voice and matching subjects
 
-Apply this pattern only when drafting or revising a dissertation or thesis, or when impersonal prose is explicitly requested. For general research papers, prefer active voice and use passive voice sparingly, using we for what the authors build, design, conduct, collect, evaluate, or find (such as We build a framework rather than A framework is built) and concrete active subjects for people, methods, and results. When writing a dissertation, keep the papers' directness while using the dissertation, chapter, study, method, participants, or results as the subject, and use procedural passives only when the procedure or data needs focus or a chapter cannot serve as the subject. This dissertation describes the overall program, this chapter describes a local study, and the study in [chapter] names an earlier study. A chapter can propose, examine, or present, but it does not collect data or find results, so in a dissertation write In [chapter], [data] was collected. The pattern This chapter as the subject lists the verbs that Hang keeps with This chapter.
+Prefer active voice and match the grammatical subject to the actor performing the action. Use we directly for what the authors build, design, conduct, collect, propose, evaluate, or find (such as We build a framework, We conducted a study, We propose [method], We evaluated [method], and We found [result]), and use concrete active subjects for computations, people, and findings ([Method] infers, Participants provided, The results show). Use passive voice sparingly, only when the object or procedure genuinely needs focus or the actor is unimportant, never as a habit to avoid we. Do not rewrite we into passive voice or into impersonal openers such as this chapter, this dissertation, this paper, or the analysis merely to avoid first person. The earlier dissertation rule that preferred passive voice or impersonal subjects over we has been removed.
 
 **Reusable forms**
 
-- General papers (active voice default): We build [framework] to [purpose], rather than A framework is built to [purpose].
-- General papers (active voice default): We conducted a study, We propose [method], We evaluated [method], and We found [result].
-- Dissertation only: We conducted a study → A study was conducted.
-- Dissertation only: We propose [method] → This chapter proposes [method].
-- Dissertation only: We found [result] → The analysis found [result].
-- Dissertation only: Our key insight is that → The key insight is that
-- Dissertation only: [Chapter] collected [data] and found [result] → In [chapter], [data] was collected [procedure]. The results show that [result].
+- We build [framework] to [purpose].
+- In this work, we designed [study] to investigate [question].
+- We conducted a study, We propose [method], We evaluated [method], and We found [result].
+- Our key insight is that [relationship].
+- [Method] infers [output] from [input] and aligns [quantity] with [signal].
+- Participants provided [data], and the results show that [finding].
 
-**Keep the meaning.** General research papers default to active voice and use passive voice sparingly, while the impersonal voice governs dissertation prose only. In both genres, keep the algorithm or method as the subject of its own computations, and avoid attributing recruitment, design decisions, or observations to an algorithm or to a chapter. Changing the subject in a dissertation must not change evidential strength, so found does not automatically become suggested. First-person paper quotations remain unchanged.
+**Keep the meaning.** Keep the algorithm or method (not we) as the subject of its own runtime computations, and avoid attributing recruitment, design decisions, or observations to an algorithm or to a paper or chapter. Do not replace a direct subject and verb with a nominalized filler frame such as The question that follows is, The focus is, The study is based on the premise that, The analysis uses, The approach taken here is to, or Here, [term] is defined as; write We ask whether, We argue that, We measure, or We define [term] as instead. Do not replace we with passive voice or with impersonal openers such as this chapter or a study was conducted as a style rule. Changing a grammatical subject must not change evidential strength, so found does not automatically become suggested. First-person paper quotations are models of this active voice.
 
-**Evidence from Hang** · weight 14 (1 instruction, 2 edits, 1 acceptance)
+**Evidence from Hang** · weight 4 (1 edit)
 
-- [HI-03](preference-signals.md#hi-03), Hang's instruction, October 11, 2026 (weight 5). “we conducted a study -> a study was conducted”.
-- [DW-20](reviews/discussion-writing-review.md#dw-20), accepted with Hang's edit (weight 4). “collected *progress* on a segment of a trajectory” became “*progress* was collected on a segment of a trajectory”. The chapter had been the subject of collected and found.
 - [DW-06](reviews/discussion-writing-review.md#dw-06), accepted with Hang's edit (weight 4). “The second stage indicates that it can” became “The results of the second stage indicate that it can”.
-- [OA-505](reviews/overall-assessment-review.md#oa-505), accepted (weight 1). “From prior work, we expect that binary feedback is noise-reduced” became “From prior work, binary feedback is expected to be noise-reduced”. This was the last we in the chapters.
 
-**Paper example** (paper voice before dissertation adaptation) — [CHARM, line 54](../reference_papers/CHARM/ROMAN%202025.tex)
+**Paper example** — [CHARM, line 54](../reference_papers/CHARM/ROMAN%202025.tex)
 
 > In this work, we designed an exploratory study investigating how human feedback patterns are associated with human characteristics.
 
-[All source examples for this pattern](source-evidence.md#impersonal-dissertation-voice).
+[All source examples for this pattern](source-evidence.md#active-voice-and-matching-subjects).
 
 ### Reporting findings and interpretations
 
-Choose a reporting form by its job. In general papers, we found and we observed work naturally alongside concrete active subjects such as the method, participants, the analysis, or the results. In a dissertation, use the analysis found and the results showed for observations. The results indicate can summarize a pattern, and this suggests or which suggests introduces a bounded interpretation. These results are consistent with links a finding to earlier evidence. Keep the reporting frame when a result from another section or chapter is brought into a discussion. Results indicate that and The results show that mark the statement as a reported result, so do not delete them to shorten the sentence. After a result, Hang writes both which suggests that and suggesting that, so do not change one into the other. For a result that the studies only associate, write associated with rather than shaped by or affected by.
+Choose a reporting form by its job. Use we found and we observed alongside concrete active subjects such as the method, participants, the analysis, or the results. The results indicate can summarize a pattern, and this suggests or which suggests introduces a bounded interpretation. These results are consistent with links a finding to earlier evidence. Keep the reporting frame when a result from another section or chapter is brought into a discussion. Results indicate that and The results show that mark the statement as a reported result, so do not delete them to shorten the sentence. After a result, Hang writes both which suggests that and suggesting that, so do not change one into the other. For a result that the studies only associate, write associated with rather than shaped by or affected by.
 
 **Reusable forms**
 
@@ -398,7 +391,7 @@ Choose a reporting form by its job. In general papers, we found and we observed 
 - This suggests that [bounded interpretation].
 - These findings motivate [specific next step].
 - Results indicate that [result] ([section or chapter]), which suggests that [bounded interpretation].
-- We collected [signal] on [unit], and the results show that [finding]. (Dissertation: In [chapter], [signal] was collected on [unit]. The results show that [finding].)
+- We collected [signal] on [unit], and the results show that [finding].
 
 **Keep the meaning.** Vary subjects and sentence structure without rotating verbs merely for variety. Demonstrates needs a direct evidential basis. Confirmed requires a specified proposition and an adequate check. Agreement with an earlier observation alone may be better expressed as consistent with. Motivate claims less than support when observations that were not designed as a comparison lead to a next step.
 
@@ -419,15 +412,13 @@ Choose a reporting form by its job. In general papers, we found and we observed 
 
 ### Reporting a difference that was not detected
 
-Report what the comparison detected. In general papers, prefer active wording such as we did not detect a difference in [measure] or we did not find a statistically significant difference. In a dissertation, use no difference in [measure] was detected or no statistically significant difference was found. State the compared groups and any tolerance or criterion that governs the analysis. For a planned comparison, write similar performance unless an equivalence test is planned.
+Report what the comparison detected. Prefer active wording such as we did not detect a difference in [measure] or we did not find a statistically significant difference. State the compared groups and any tolerance or criterion that governs the analysis. For a planned comparison, write similar performance unless an equivalence test is planned.
 
 **Reusable forms**
 
 - We did not detect a difference in [measure] between [A] and [B] under [criterion].
 - We did not find a statistically significant difference in [outcome] between [conditions].
 - Such a comparison would test whether [method] can reach similar performance with [less effort].
-- Dissertation only: No difference in [measure] was detected between [A] and [B] under [criterion].
-- Dissertation only: No statistically significant difference in [outcome] was found between [conditions].
 
 **Keep the meaning.** A nonsignificant result does not establish equivalence, identical performance, or disappearance of an effect. Avoid the difference vanishes and as good as unless the analysis actually supports that stronger claim.
 
@@ -545,7 +536,7 @@ Name the study design or method assumption, explain the limit it places on a cla
 
 ### Contribution statements
 
-State what the paper, dissertation, or chapter contributes, using the research operation, resulting method, characterization, or dataset. In general papers, prefer active voice with we for what the authors build, propose, or introduce (such as We build a framework or We propose [method]). Connect it to a practical benefit at the strength the evidence supports.
+State what the work contributes, using the research operation, resulting method, characterization, or dataset. Prefer active voice with we for what the authors build, propose, or introduce (such as We build a framework or We propose [method]). Connect it to a practical benefit at the strength the evidence supports.
 
 **Reusable forms**
 
@@ -553,7 +544,6 @@ State what the paper, dissertation, or chapter contributes, using the research o
 - In this work, we propose [method], which [operation].
 - The main contribution of this work is [specific contribution].
 - An additional contribution is [dataset / method / finding].
-- Dissertation only: This dissertation makes the following contributions:
 
 **Keep the meaning.** Use first only where its scope is defensible. Keep a contribution distinct from an aspiration. A dataset release, empirical characterization, and performance improvement are different kinds of contribution. Hang accepted each of the four suggestions that replaced a claim of being the first work with what the chapter does, and with few studies have examined where the gap matters.
 
@@ -655,7 +645,7 @@ When a sentence that Hang wrote has a spelling or grammar error, correct the err
 
 **Keep the meaning.** Keeping the wording does not mean keeping the error, so still offer the correction alone, in its smallest form. The review records each decision and the final wording, not the reason. That the rewording was the reason is a reading of what the declined versions changed. Ten of the eleven declined suggestions reworded an existing sentence, and seven of the ten were spelling or grammar items, so their corrections were declined together with the rewording. Text that an assistant drafted can be reworded more freely, as the accepted replacements under Literal wording show. Across the dissertation reviews of October 12 to 15, 2026, Hang declined 32 percent of the decided changes to passages taken from the papers and 19 percent of the changes to other passages. Among rewordings of new text in the Chapter 8 review, the rate was 9 percent. These rates count where a passage came from, not who wrote each word.
 
-**Evidence from Hang** · weight 32 (2 edits, 7 declines, 3 acceptances)
+**Evidence from Hang** · weight 32 (2 edits, 9 declines, 1 acceptance)
 
 - [DW-37](reviews/discussion-writing-review.md#dw-37), accepted with Hang's edit (weight 4). Suggested “whether the model continues to benefit from”. Hang's wording is “whether the model would always benefit from”. Hang accepted the grammar corrections in this sentence and put this phrase back.
 - [DW-56](reviews/discussion-writing-review.md#dw-56), accepted with Hang's edit (weight 4). Suggested “Skills grounded in the literature could allow”. Hang's wording is “Literature-grounded skills could allow”.
@@ -672,52 +662,13 @@ When a sentence that Hang wrote has a spelling or grammar error, correct the err
 
 **Basis.** This pattern comes from the evidence from Hang above. It has no paper example.
 
-### This chapter as the subject
-
-This pattern governs dissertation chapters. Keep This chapter as the subject of a verb that describes what the chapter itself does, such as argues, asks, analyzes, defines, focuses on, investigates, measures, builds on, and begins or completes a stage of this dissertation. In a dissertation, replace it when a more specific actor does the work, such as the results (The results demonstrate), a method (CHARM is proposed as), or an instrument (The codebook focuses on), and drop in this chapter where it only repeats the scope of the sentence, as in In this chapter, [parameter] is set to [value]. In a general paper, prefer active voice with we instead of those passives, such as We propose CHARM as [description] and In the experiments, we set [parameter] to [value].
-
-**Reusable forms**
-
-- This chapter argues that [claim].
-- This chapter asks whether [question].
-- This chapter measures how [quantity], and examines whether [question].
-- This chapter builds on these results and characterizes [signal], [description].
-- The results demonstrate that [finding].
-- Dissertation only: [Method] is proposed as [description].
-- Dissertation only: In the experiments, [parameter] is set to [value].
-
-**Keep the meaning.** This pattern is specific to dissertation chapters. In general papers, use active first person such as We propose [method] and In the experiments, we set [parameter] to [value] rather than passive replacements. In a dissertation, do not replace This chapter with a frame built on a noun, such as The question that follows is, the focus is, The study is based on the premise, The analysis uses, or Here, [term] is defined as. Hang declined each of these. Hang asked for this review because This chapter was used so many times, and then accepted 16 suggestions and declined 10. Hang's own later edits of two openings kept This chapter measures and This chapter builds on these results. A repeated This chapter in a chapter opening is acceptable. Whether This chapter showed should become The results of this chapter showed is undecided, since the same change was accepted once and declined once.
-
-**Evidence from Hang** · weight 46 (1 instruction, 2 hand edits, 9 declines, 6 acceptances)
-
-- [HI-08](preference-signals.md#hi-08), Hang's instruction, October 14, 2026 (weight 5). “"this chapter" has been used so many times, propose replacement suggestions”.
-- [HE-08](preference-signals.md#he-08), Hang's own edit (weight 4). “Rather than reducing the variability of scalar feedback by reducing its information, this chapter measures” became “This chapter measures how inconsistent scalar feedback actually is”. TC-501 had proposed the approach taken here is to measure.
-- [HE-09](preference-signals.md#he-09), Hang's own edit (weight 4). “This chapter builds on these results to design a signal” became “This chapter builds on these results and characterizes”. TC-602 had proposed These results motivate the design of a signal.
-- [TC-305](reviews/this-chapter-review.md#tc-305), declined (weight 3). Suggested “The study is based on the premise that”. Hang kept “This chapter argues that”.
-- [TC-401](reviews/this-chapter-review.md#tc-401), declined (weight 3). Suggested “The question that follows is whether”. Hang kept “This chapter asks whether”.
-- [TC-403](reviews/this-chapter-review.md#tc-403), declined (weight 3). Suggested “the focus is on identifying”. Hang kept “this chapter focuses on identifying”.
-- [TC-404](reviews/this-chapter-review.md#tc-404), declined (weight 3). Suggested “The analysis uses data from a public space study”. Hang kept “This chapter analyzes data from a public space study”.
-- [TC-408](reviews/this-chapter-review.md#tc-408), declined (weight 3). Suggested “Here, non-optimal behaviors in human demonstrations are defined as”. Hang kept “This chapter defines non-optimal behaviors in human demonstrations as”.
-- [TC-406](reviews/this-chapter-review.md#tc-406), declined (weight 3). Suggested “The premise is that”. Hang kept “The premise of this chapter is that”.
-- [TC-413](reviews/this-chapter-review.md#tc-413), declined (weight 3). Suggested “One limitation of the analysis”. Hang kept “One limitation of this chapter”.
-- [TC-412](reviews/this-chapter-review.md#tc-412), declined (weight 3). Suggested “defined above”. Hang kept “defined in this chapter”.
-- [CP-08](reviews/connection-paragraph-review.md#cp-08), declined (weight 3). Suggested “The results of this chapter showed that the feedback non-experts give”. Hang kept “This chapter showed that the feedback non-experts give”.
-- [TC-304](reviews/this-chapter-review.md#tc-304), accepted (weight 1). “This chapter demonstrates that” became “The results demonstrate that”.
-- [TC-307](reviews/this-chapter-review.md#tc-307), accepted (weight 1). “this chapter proposes CHARM, a novel human feedback simulation method” became “CHARM is proposed as a novel human feedback simulation method”.
-- [TC-410](reviews/this-chapter-review.md#tc-410), accepted (weight 1). “This chapter focuses on the following four types” became “The codebook focuses on the following four types”.
-- [TC-506](reviews/this-chapter-review.md#tc-506), accepted (weight 1). “In this chapter, $k$ is set to $20$” became “In the experiments, $k$ is set to $20$”.
-- [TC-704](reviews/this-chapter-review.md#tc-704), accepted (weight 1). “This chapter develops a reward learning framework, PHIRL,” became “PHIRL is a reward learning framework”.
-- [CP-13](reviews/connection-paragraph-review.md#cp-13), accepted (weight 1). “This chapter showed that scalar feedback, once stabilized” became “The results of this chapter showed that scalar feedback, once stabilized”.
-
-**Basis.** This pattern comes from the evidence from Hang above. It has no paper example.
-
 ### Qualifying a result
 
 Qualify a sentence when it misstates what the evidence shows. Hang accepted this for a null result written as no difference, for a cause or intention that was not measured, for a guarantee, for a heading that claims more than its section, and for a result that one scenario established. Hang declined qualifications that narrow a positive result the chapter reports with a test, such as removing significantly from PHIRL significantly outperforms baselines or naming the one algorithm or domain of an evaluation. Hang also declined sentences added to say that evidence is weak. Offer the second kind as a question in the note of a review item, not as a change.
 
 **Reusable forms**
 
-- We did not detect a significant difference in [measure] between [A] and [B]. (Dissertation: No significant difference in [measure] was detected between [A] and [B].)
+- We did not detect a significant difference in [measure] between [A] and [B].
 - [Behaviors] may be intentional.
 - [Pattern] may help explain why [observation].
 - A qualitative analysis illustrates how [mechanism] can discourage [examined behaviors].
@@ -769,7 +720,7 @@ Ground motivation in what a robot needs to learn, what users can provide, and wh
 
 ### Direct subjects and concrete details
 
-Prefer active voice over passive voice, and state who or what acts, what was found, and why it matters. In general papers, use we as the subject for what the authors build, design, conduct, collect, or evaluate (such as We build a framework rather than A framework is built), and use the method, participants, analysis, or results for their own actions and outcomes. Use passive voice sparingly, only when the object or procedure needs focus or the actor is unimportant. In a dissertation, use this dissertation, this chapter, the study, the method, participants, or results as the subject instead of we. Open a sentence with its subject, not with a That clause. Follow an abstract claim with the task, object, count, or observation that makes it inspectable. Reuse study examples in discussion when they help explain a broader point.
+Prefer active voice over passive voice, and state who or what acts, what was found, and why it matters. Use we as the subject for what the authors build, design, conduct, collect, or evaluate (such as We build a framework rather than A framework is built), and use the method, participants, analysis, or results for their own actions and outcomes. Use passive voice sparingly, only when the object or procedure needs focus or the actor is unimportant, never as a rule to avoid we. Open a sentence with its subject, not with a That clause. Follow an abstract claim with the task, object, count, or observation that makes it inspectable. Reuse study examples in discussion when they help explain a broader point.
 
 **Reusable forms**
 
@@ -908,14 +859,14 @@ Use literal verbs to state the relationship between findings, such as suggest, a
 
 ### Chapter openings
 
-In a dissertation, open a research chapter with one sentence that places it in the three stages, such as This chapter completes the first stage of this dissertation. Then give the chapter's own introduction. State the gap in prior work, the key insight or the aim and hypothesis, what the chapter investigates or proposes, the study with its participants and task, the main findings, and what the findings are useful for. Say where the code and data are, and end the opening with the related-work pointer and the originally published as line. There is no separate Introduction heading. When revising an opening, move and cut sentences rather than writing new ones.
+In a dissertation, open a research chapter with one sentence that places it in the three stages, such as This chapter completes the first stage of this dissertation. Then give the chapter's own introduction. State the gap in prior work, the key insight or the aim and hypothesis, what we investigate or propose, the study with its participants and task, the main findings, and what the findings are useful for. Say where the code and data are, and end the opening with the related-work pointer and the originally published as line. There is no separate Introduction heading. When revising an opening, move and cut sentences rather than writing new ones.
 
 **Reusable forms**
 
 - This chapter completes the [first] stage of this dissertation.
 - This chapter begins the second stage of this dissertation, [stage name], by revisiting [design choice], which is [choice].
 - This chapter completes the second stage of this dissertation by formalizing [signal].
-- This chapter presents the final stage of this dissertation, which is to [aim]. Thus, this chapter proposes [method], [description].
+- This chapter presents the final stage of this dissertation, which is to [aim]. We propose [method], [description].
 - The main contributions of this chapter are [contributions].
 - The related work for this chapter is reviewed in [section], and the work presented in this chapter was originally published as ``\textbf{[title]}''~\cite{[key]}.
 
@@ -1171,7 +1122,7 @@ Use However for a contrast, Thus or Therefore for a supported consequence, Speci
 
 ### A roadmap with actual content
 
-Open a substantial section with what it will explain and, when useful, the order. In general papers, use we or this section as the subject. In a dissertation, use this section or this chapter. One clause is enough when the paragraphs that follow open with statements that name the items.
+Open a substantial section with what it will explain and, when useful, the order. Use we or this section as the subject. One clause is enough when the paragraphs that follow open with statements that name the items.
 
 **Reusable forms**
 
@@ -1205,7 +1156,7 @@ Build a study summary from setup or instrument, to participant action, to analyt
 - We designed [instrument] to capture [property]. Participants provided [data] during [task], and we examined [question].
 - We presented [stimuli] under [design], allowing us to compare [measure] across [conditions].
 
-**Keep the meaning.** Design describes what could be studied and does not establish what was found. Use the actual participants, setting, and data rather than filling a template with numbers from another paper. In a dissertation, replace we with impersonal or procedural wording such as [Instrument] was designed to capture [property] and The analysis examined [question].
+**Keep the meaning.** Design describes what could be studied and does not establish what was found. Use the actual participants, setting, and data rather than filling a template with numbers from another paper.
 
 **Paper example** — [STEADY, line 277](../reference_papers/STEADY/IEEEexample.tex)
 
@@ -1336,7 +1287,7 @@ Put the purpose first when the reader needs to understand the design choice befo
 - We used [design choice] to compare [measure] across [conditions].
 - [Repeated observation], allowing us to compare [measure] across [conditions].
 
-**Keep the meaning.** The purpose describes what the procedure enables, not its success. Avoid to prove for an empirical investigation, and ensure the subject can perform the action in the purpose clause. In a dissertation, use impersonal wording such as To investigate [question], [data] were collected under [setting].
+**Keep the meaning.** The purpose describes what the procedure enables, not its success. Avoid to prove for an empirical investigation, and ensure the subject can perform the action in the purpose clause.
 
 **Paper example** — [STEADY, line 302](../reference_papers/STEADY/IEEEexample.tex)
 
@@ -1518,7 +1469,7 @@ Build a study introduction around the practical task and a particular assumption
 
 **Reusable forms**
 
-- Practical stake → prior assumption → overlooked behavior → insight or question → our approach (or this chapter's approach in a dissertation) → findings → contribution.
+- Practical stake → prior assumption → overlooked behavior → insight or question → our approach → findings → contribution.
 - Prior [methods] assume [A]. In human teaching, however, [relevant constraint]. This raises the question of whether [testable question].
 
 **Keep the meaning.** The seven moves are an organizing default, not seven mandatory paragraphs. Do not dismiss all prior work or present the chapter's later finding as already established in its motivation. Support the assumption with the cited work.
@@ -1704,7 +1655,6 @@ After explaining the relevant methods or studies, close with the concrete differ
 
 - Our work differs from prior work by [specific research choice].
 - Prior [methods] address [scope]. In contrast, we examine [different bounded question].
-- Dissertation only: This chapter differs from prior work by [specific research choice].
 
 **Keep the meaning.** A difference is not automatically an advantage. A claimed improvement in efficiency or human effort needs its own evidence. Frame it as a goal when that is all the current passage establishes.
 
@@ -1772,7 +1722,7 @@ Write slide text in few words and in the tone a presenter uses aloud, scientific
 - AI agents can plan long-horizon tasks and correct their own mistakes.
 - AIRL's reward dips only a little at each drop.
 
-**Keep the meaning.** This pattern is for the talk and the film, not for dissertation chapters, whose impersonal voice stays. First person is normal on slides and in speaker notes. A slide line can keep a short shape that Hang wrote, such as Robots that learn from more, and from everyone. The slide guidelines of the talk hold the layout and visual rules, and this pattern holds only the wording. A joke added to the speaker notes was declined, and so were three suggestions to cut a slide or a line that repeated an earlier one.
+**Keep the meaning.** This pattern is for talks and films, not for formal paper or chapter prose. First person is normal on slides and in speaker notes. A slide line can keep a short shape that Hang wrote, such as Robots that learn from more, and from everyone. The slide guidelines of the talk hold the layout and visual rules, and this pattern holds only the wording. A joke added to the speaker notes was declined, and so were three suggestions to cut a slide or a line that repeated an earlier one.
 
 **Evidence from Hang** · weight 82 (3 instructions, 4 hand edits, 2 edits, 10 declines, 7 acceptances, 3 notes)
 
@@ -1920,6 +1870,6 @@ In a talk, give future work as what the direction is and what it would make poss
 
 The two source libraries draw on CHARM, Demonstration Sidetracks, STEADY, Progress, PHIRL, and the RSS Pioneers prospectus. Five are coauthored and the prospectus is single-authored. These sources support a reference for Hang's manuscript voice across general papers and dissertations, not attribution of every sentence to Hang personally.
 
-The guide combines observed manuscript patterns, dissertation preferences recorded in the source libraries, reusable editorial forms, and evidence from Hang. Although the reference was originally compiled during Hang's dissertation work, general research papers default to active voice with sparing passive voice, and the impersonal dissertation voice applies only to dissertations or when impersonal prose is explicitly requested. The reviews record each decision and the final wording, and only sometimes a note from Hang, so the guidance drawn from a decision is a reading of what changed. Hang's instructions are quoted as typed, including spelling. A later instruction from Hang replaces any pattern. Some edited wording in the record still needs a check before it is used, and [review-decisions.md](review-decisions.md) lists those items.
+The guide combines observed manuscript patterns, reusable editorial forms, and evidence from Hang. Although the reference was originally compiled during Hang's dissertation work, the earlier dissertation rule preferring passive voice or impersonal subjects (such as `this chapter` or `this dissertation`) over `we` has been removed; prefer active voice with `we` naturally, and treat historical impersonal-voice review records in the archive as provenance only. The reviews record each decision and the final wording, and only sometimes a note from Hang, so the guidance drawn from a decision is a reading of what changed. Hang's instructions are quoted as typed, including spelling. A later instruction from Hang replaces any pattern. Some edited wording in the record still needs a check before it is used, and [review-decisions.md](review-decisions.md) lists those items.
 
 Reviews that were still undecided on October 19, 2026 give no evidence, except where Hang applied their suggestions by hand. They are listed in [review-decisions.md](review-decisions.md#undecided-reviews).

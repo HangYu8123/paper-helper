@@ -22,7 +22,7 @@ Before drafting or revising Hang's prose, read the terms with fixed meanings and
 
 For a term's counts, an example sentence, or its source, search [vocabulary_ref/tech-vocabulary.md](vocabulary_ref/tech-vocabulary.md).
 
-To check a draft, run from this skill's folder `python vocabulary_ref/tools/check_vocabulary.py <file>.tex`, with `--out <report>.md` to save the report. It needs Python 3.8 or newer and nothing else. A word in the report is a prompt to look at the sentence, not an error, and a word outside the vocabulary is not wrong for that reason alone.
+To check a draft, run from this skill's folder `python vocabulary_ref/tools/check_vocabulary.py <file>.tex`, with `--out <report>.md` to save the report. It needs Python 3.8 or newer and nothing else. A word in the report is a prompt to look at the sentence, not an error, and a word outside the vocabulary is not wrong for that reason alone. For papers outside robot learning and human-robot interaction, treat Hang's HRI lexicon as advisory: pass `--avoid-only` (to flag only common academic words Hang avoids without HRI-domain noise) and optionally `--domain-vocab <path/to/domain_vocabulary.json>` so terms from the paper's own field are recognized.
 
 The common academic words that read as AI-drafted and the phrases Hang replaced in review are rules of style, not vocabulary, so they are not listed here. The phrases are in the `writing-style` skill.
 

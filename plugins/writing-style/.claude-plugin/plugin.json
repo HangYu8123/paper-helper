@@ -1,7 +1,7 @@
 {
   "name": "writing-style",
-  "version": "2.1.1",
-  "description": "Hang Yu's writing style: 72 writing patterns with weighted evidence from instructions, hand edits, and 16 review records, entered through a short quick reference, and the committee writing style reference. polish-paper and review-paper use it for the wording of every proposal and review. It uses writing-vocabulary for technical terms when that plugin is installed, and works without it.",
+  "version": "2.1.2",
+  "description": "Hang Yu's writing style: compact general-paper guide (writing-style-guide.md, covering active voice, plain tone vs. story, clarity for readers outside the subfield, anti-AI-slop rules, minimal edits, and review cards) and field-conventions.md as the default read, plus the full 71-pattern evidence archive and committee reference for disputed wording. polish-paper, review-paper, and review-everything use it for every draft, proposal, review, and card.",
   "author": {
     "name": "Hang Yu",
     "url": "https://github.com/HangYu8123"

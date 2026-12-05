@@ -5,7 +5,7 @@ Checked on October 19, 2026.
 | Check | Result |
 | --- | --- |
 | Source entry coverage | 96 of 96 entries accounted for, each with one primary merged home |
-| Patterns | 72 patterns across 7 categories: 59 merged from the source libraries and 13 from evidence from Hang |
+| Patterns | 71 patterns across 7 categories: 59 merged from the source libraries and 12 from evidence from Hang (after removing the dissertation-only `This chapter as the subject` pattern on December 4, 2026) |
 | v1 quotation occurrences | 103 checked against exact current source lines and file hashes |
 | Claude quotation occurrences | 177 checked against source-line windows using the original library's transcription conventions |
 | Evidence retained | All 280 source quotation occurrences represented; exact duplicates within a pattern combined with attribution |

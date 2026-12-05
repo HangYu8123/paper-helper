@@ -93,12 +93,11 @@ The measures come from the running prose of the numbered chapters, as extracted 
 
 ## Compared with Hang's reference
 
-Of the 63 patterns, 49 say the same as Hang's reference, 10 add something it does not cover, and 4 differ from Hang's preference. Where they differ, Hang's preference takes priority.
+Of the 63 patterns, 50 say the same as Hang's reference, 10 add something it does not cover, and 3 differ from Hang's preference. Where they differ, Hang's preference takes priority.
 
 **Differs from Hang's preference**
 
 - [Evaluative and emphatic words](#evaluative-and-emphatic-words). Writer C uses strong evaluative words. Hang's reference asks for few value words.
-- [First person and the impersonal voice](#first-person-and-the-impersonal-voice). All three use we, and Writer A uses it least. Hang's dissertation is impersonal.
 - [Register](#register). Writer C uses contractions and idioms. Hang's reference asks for literal wording.
 - [Colons and semicolons](#colons-and-semicolons). All three use more of both marks than Hang wants. Hang's draft is already near the low end.
 
@@ -117,7 +116,7 @@ Of the 63 patterns, 49 say the same as Hang's reference, 10 add something it doe
 
 **Says the same as Hang's reference**
 
-[Names for the document](#names-for-the-document), [Verbs for what a chapter does](#verbs-for-what-a-chapter-does), [Develop, instantiate, validate, evaluate](#develop-instantiate-validate-evaluate), [Enable and leverage](#enable-and-leverage), [Insight, intuition, and observation](#insight-intuition-and-observation), [People in the studies](#people-in-the-studies), [Words for imperfect human input](#words-for-imperfect-human-input), [Graded words for evidence](#graded-words-for-evidence), [Suggest, may, might, could](#suggest-may-might-could), [Prior work and efforts](#prior-work-and-efforts), [A result with its test](#a-result-with-its-test), [A difference that was not found](#a-difference-that-was-not-found), [Hypotheses and verdicts](#hypotheses-and-verdicts), [Possible explanations](#possible-explanations), [Limitations stated plainly](#limitations-stated-plainly), [Wording for future work](#wording-for-future-work), [Contribution statements](#contribution-statements), [Definitions in a full sentence](#definitions-in-a-full-sentence), [Where the work was published and who did it](#where-the-work-was-published-and-who-did-it), [A concrete scene before the abstraction](#a-concrete-scene-before-the-abstraction), [The gap, then the response](#the-gap-then-the-response), [Research as iteration](#research-as-iteration), [Implications for other researchers](#implications-for-other-researchers), [Observations and participants' words](#observations-and-participants-words), [A step, not an end point](#a-step-not-an-end-point), [Sentence length](#sentence-length), [A short sentence that states the point](#a-short-sentence-that-states-the-point), [Openers that mark the step](#openers-that-mark-the-step), [Parentheses for specifics](#parentheses-for-specifics), [For example after a general claim](#for-example-after-a-general-claim), [A result with the clause that interprets it](#a-result-with-the-clause-that-interprets-it), [Concession first](#concession-first), [Rather than and instead](#rather-than-and-instead), [First, Second, Third](#first-second-third), [Purpose before the action](#purpose-before-the-action), [This with a noun](#this-with-a-noun), [Parallel sentences for conditions](#parallel-sentences-for-conditions), [Because at the start](#because-at-the-start), [The introduction](#the-introduction), [An outline with content](#an-outline-with-content), [Chapter openings](#chapter-openings), [Linking a chapter to the one before](#linking-a-chapter-to-the-one-before), [Chapter endings](#chapter-endings), [A study in a fixed order](#a-study-in-a-fixed-order), [A method from idea to steps](#a-method-from-idea-to-steps), [Related work that ends on this work](#related-work-that-ends-on-this-work), [A discussion in themed paragraphs](#a-discussion-in-themed-paragraphs), [Discussion order](#discussion-order), [Future work from scope and limits](#future-work-from-scope-and-limits).
+[Names for the document](#names-for-the-document), [Verbs for what a chapter does](#verbs-for-what-a-chapter-does), [Develop, instantiate, validate, evaluate](#develop-instantiate-validate-evaluate), [Enable and leverage](#enable-and-leverage), [Insight, intuition, and observation](#insight-intuition-and-observation), [People in the studies](#people-in-the-studies), [Words for imperfect human input](#words-for-imperfect-human-input), [Graded words for evidence](#graded-words-for-evidence), [Suggest, may, might, could](#suggest-may-might-could), [Prior work and efforts](#prior-work-and-efforts), [First person and the impersonal voice](#first-person-and-the-impersonal-voice), [A result with its test](#a-result-with-its-test), [A difference that was not found](#a-difference-that-was-not-found), [Hypotheses and verdicts](#hypotheses-and-verdicts), [Possible explanations](#possible-explanations), [Limitations stated plainly](#limitations-stated-plainly), [Wording for future work](#wording-for-future-work), [Contribution statements](#contribution-statements), [Definitions in a full sentence](#definitions-in-a-full-sentence), [Where the work was published and who did it](#where-the-work-was-published-and-who-did-it), [A concrete scene before the abstraction](#a-concrete-scene-before-the-abstraction), [The gap, then the response](#the-gap-then-the-response), [Research as iteration](#research-as-iteration), [Implications for other researchers](#implications-for-other-researchers), [Observations and participants' words](#observations-and-participants-words), [A step, not an end point](#a-step-not-an-end-point), [Sentence length](#sentence-length), [A short sentence that states the point](#a-short-sentence-that-states-the-point), [Openers that mark the step](#openers-that-mark-the-step), [Parentheses for specifics](#parentheses-for-specifics), [For example after a general claim](#for-example-after-a-general-claim), [A result with the clause that interprets it](#a-result-with-the-clause-that-interprets-it), [Concession first](#concession-first), [Rather than and instead](#rather-than-and-instead), [First, Second, Third](#first-second-third), [Purpose before the action](#purpose-before-the-action), [This with a noun](#this-with-a-noun), [Parallel sentences for conditions](#parallel-sentences-for-conditions), [Because at the start](#because-at-the-start), [The introduction](#the-introduction), [An outline with content](#an-outline-with-content), [Chapter openings](#chapter-openings), [Linking a chapter to the one before](#linking-a-chapter-to-the-one-before), [Chapter endings](#chapter-endings), [A study in a fixed order](#a-study-in-a-fixed-order), [A method from idea to steps](#a-method-from-idea-to-steps), [Related work that ends on this work](#related-work-that-ends-on-this-work), [A discussion in themed paragraphs](#a-discussion-in-themed-paragraphs), [Discussion order](#discussion-order), [Future work from scope and limits](#future-work-from-scope-and-limits).
 
 ## Vocabulary
 
@@ -130,13 +129,13 @@ Each writer settles on a small set of names for the document and repeats them. W
 **Reusable forms**
 
 - This dissertation presents [contribution].
-- In this work, [term] is defined as [definition].
+- In this work, we define [term] as [definition].
 - The remainder of this document is organized as follows.
-- [Analysis or dataset] was [performed / collected] as part of this dissertation work.
+- We [performed / collected] [analysis or dataset] as part of this dissertation work.
 
-**In Hang's dissertation.** Keep this dissertation for the whole program and this chapter for one study, as Hang's reference already says. This work is common in all three and is acceptable for a short reference to the program. Choose dissertation or thesis and use only that one. A chapter that came from a paper should not call itself this paper.
+**In Hang's dissertation.** Use this dissertation for the whole program and this chapter for one study when naming the document, while using active voice with we for the authors' actions. This work is common in all three and is acceptable for a short reference to the program. Choose dissertation or thesis and use only that one. A chapter that came from a paper should not call itself this paper.
 
-Related patterns in Hang's reference are [Impersonal dissertation voice](../writing_style_ref/hangs-writing-style-reference.md#impersonal-dissertation-voice) and [Established dissertation terminology](../writing_style_ref/hangs-writing-style-reference.md#established-dissertation-terminology).
+Related patterns in Hang's reference are [Active voice and matching subjects](../writing_style_ref/hangs-writing-style-reference.md#active-voice-and-matching-subjects) and [Established dissertation terminology](../writing_style_ref/hangs-writing-style-reference.md#established-dissertation-terminology).
 
 **Examples**
 
@@ -163,13 +162,13 @@ A chapter or the dissertation is the subject of a small set of verbs. Writer A u
 **Reusable forms**
 
 - This chapter reviews [literature] in [fields].
-- This chapter introduces [model or method], in which [one-clause description].
+- In this chapter, we introduce [model or method], in which [one-clause description].
 - This chapter presents [number] studies that [purpose].
-- This chapter describes [system or procedure].
+- In this chapter, we formalize [problem] and describe [system or procedure].
 
-**In Hang's dissertation.** These verbs match the ones in Hang's reference. A chapter can present, introduce, review, or describe. It does not collect data or find results. Formalize promises a formal definition, so use it only where one follows.
+**In Hang's dissertation.** These verbs work with we or with a chapter as the subject when describing what a section covers. A chapter can present, introduce, review, or describe, while we should be used for collecting data, running studies, or finding results. Formalize promises a formal definition, so use it only where one follows.
 
-Related patterns in Hang's reference are [Research actions](../writing_style_ref/hangs-writing-style-reference.md#research-actions) and [Impersonal dissertation voice](../writing_style_ref/hangs-writing-style-reference.md#impersonal-dissertation-voice).
+Related patterns in Hang's reference are [Research actions](../writing_style_ref/hangs-writing-style-reference.md#research-actions) and [Active voice and matching subjects](../writing_style_ref/hangs-writing-style-reference.md#active-voice-and-matching-subjects).
 
 **Examples**
 
@@ -195,9 +194,9 @@ Writer A moves each contribution through a fixed chain of verbs. A model is form
 
 **Reusable forms**
 
-- [Method] is instantiated for [task type] and evaluated in [study].
-- [Idea] was validated in [setting] with [participants].
-- [Framework] was evaluated on [benchmark or task] against [baselines].
+- We instantiate [method] for [task type] and evaluate it in [study].
+- We validated [idea] in [setting] with [participants].
+- We evaluated [framework] on [benchmark or task] against [baselines].
 
 **In Hang's dissertation.** Useful for the method chapters, where a general idea is followed by one implementation and one evaluation. Keep Hang's limit on validate, which needs a stated check. Evaluate does not say that the outcome was favorable.
 
@@ -228,7 +227,7 @@ Enable is the shared verb for what the research makes possible for a robot or a 
 **Reusable forms**
 
 - [Method] enables [agent] to [action] without [requirement].
-- This chapter leverages [existing result or structure] to [purpose].
+- We leverage [existing result or structure] to [purpose].
 
 **In Hang's dissertation.** Both verbs are familiar to these readers, and leveraging is already in the title of the dissertation. Give enable an agent and an action. Hang's reference prefers the operation to a vague benefit, so follow enable with what the method does.
 
@@ -258,11 +257,11 @@ The central idea of a method is named as an idea before it is implemented. Write
 
 **Reusable forms**
 
-- The main insight of this chapter is that [relationship].
+- Our main insight is that [relationship].
 - The intuition is that if [condition], then [consequence].
 - [Study] provides insight into [question].
 
-**In Hang's dissertation.** This is the handoff from a finding to a method in Hang's reference. State the intuition once in a sentence and reuse that sentence. In the impersonal voice, the insight belongs to the chapter or the method.
+**In Hang's dissertation.** This is the handoff from a finding to a method in Hang's reference. State the intuition once in a sentence and reuse that sentence.
 
 Related patterns in Hang's reference are [An intuition leading to an operation](../writing_style_ref/hangs-writing-style-reference.md#an-intuition-leading-to-an-operation) and [A study finding leading to a method](../writing_style_ref/hangs-writing-style-reference.md#a-study-finding-leading-to-a-method).
 
@@ -290,7 +289,7 @@ Participants is the word inside a study for all three. Outside a study the words
 
 **Reusable forms**
 
-- [N] participants were recruited from [population].
+- We recruited [N] participants from [population].
 - Participants experienced one of [N] conditions.
 - Non-expert users can use [approach] to [teach / provide] [signal].
 
@@ -471,19 +470,19 @@ Related patterns in Hang's reference are [Value words and novelty](../writing_st
 
 ### First person and the impersonal voice
 
-*Seen in Writer A, Writer B, and Writer C. Differs from Hang's preference, which takes priority.*
+*Seen in Writer A, Writer B, and Writer C. Hang's reference says the same.*
 
-This is the largest measured difference among the three, and between them and Hang's draft. We, our, and us appear 6.7 times per 1,000 words in Writer A, 18.0 in Writer B, and 25.7 in Writer C. Hang's draft has 0.0. Writer A's abstract, introduction, chapter abstracts, and summaries are almost entirely impersonal, with this work, the model, and passive verbs as subjects, and we appears inside the study sections. Writer B and Writer C use we throughout, also for work by the single author. Writer C changes to I in the final chapter for her own plans. Writer B writes the author where she separates her part from a team's.
+This is the largest measured difference among the three, and between them and Hang's earlier dissertation draft. We, our, and us appear 6.7 times per 1,000 words in Writer A, 18.0 in Writer B, and 25.7 in Writer C. Hang's October 12 draft had 0.0, reflecting an earlier dissertation rule that has since been removed. Writer A's abstract, introduction, chapter abstracts, and summaries are largely impersonal, with this work, the model, and passive verbs as subjects, while we appears inside the study sections. Writer B and Writer C use we throughout, also for work by the single author. Writer C changes to I in the final chapter for her own plans. Writer B writes the author where she separates her part from a team's.
 
 **Reusable forms**
 
-- [Topic] is formalized as [problem] in which [description].
-- This work presents [approach] that includes [parts].
-- [Algorithm] is validated in [study], and it is shown that [result].
+- In this work, we formalize [topic] as [problem] in which [description].
+- In this work, we develop [approach] and contribute [parts].
+- We validate [algorithm] in [study] and show that [result].
 
-**In Hang's dissertation.** Hang's dissertation is impersonal by default and that decision stands. Writer A's dissertation shows the same voice in the framing parts, so a committee member's own writing supports it. Since all three use we in study sections, a remaining we in a procedure would not look unusual to these readers. It is still replaced under Hang's own rule.
+**In Hang's dissertation.** Hang's reference now prefers active voice with we for the authors' actions and no longer replaces we with passive voice or impersonal subjects. Writer B and Writer C use we throughout, and all three use we in study sections, so active first-person prose fits these readers as well. The zero count in the table reflects Hang's earlier October 12 draft before that rule was removed.
 
-The related pattern in Hang's reference is [Impersonal dissertation voice](../writing_style_ref/hangs-writing-style-reference.md#impersonal-dissertation-voice).
+The related pattern in Hang's reference is [Active voice and matching subjects](../writing_style_ref/hangs-writing-style-reference.md#active-voice-and-matching-subjects).
 
 **Examples**
 
@@ -541,7 +540,7 @@ A null result is reported as something the analysis did not find, and the senten
 
 **Reusable forms**
 
-- No significant difference was found in [measure] between [conditions].
+- We did not find a significant difference in [measure] between [conditions].
 - [Trend with values], however this trend did not reach statistical significance.
 - This does not mean that [A] is as good as [B]. It shows that [bounded statement].
 
@@ -576,7 +575,7 @@ Hypotheses are numbered and stated before the results. The verdict is attached t
 - [Result with statistic], supporting H[n].
 - Thus the first part of H[n], [content], is supported, but not [the second part].
 - These results support H[n], although the evidence for [part] is weaker.
-- No support was found for the hypothesis that [content].
+- We did not find support for the hypothesis that [content].
 
 **In Hang's dissertation.** Same practice as Hang's reference. Keep the verdict in the sentence that reports the deciding result, which matches Hang's preference for keeping a result and its interpretation together.
 
@@ -674,7 +673,7 @@ Future work is written with a modal that shows how firm the plan is. Writer A us
 - Future work could [action], which would [benefit].
 - One possible direction for future work is [topic]. Another area of future work is [topic].
 
-**In Hang's dissertation.** Hang's reference uses Future work could and One planned step is to, with would for what a planned study does. Writer C's I plan to shows that planned work stated as a plan is accepted in a final chapter, and in Hang's impersonal voice this is one planned step. Write only what Hang's notes say.
+**In Hang's dissertation.** Hang's reference uses Future work could and One planned step is to, with would for what a planned study does. Writer C's I plan to shows that planned work stated as a plan is accepted in a final chapter. Write only what Hang's notes say.
 
 Related patterns in Hang's reference are [Limitations and future work](../writing_style_ref/hangs-writing-style-reference.md#limitations-and-future-work) and [Future work drafted from notes](../writing_style_ref/hangs-writing-style-reference.md#future-work-drafted-from-notes).
 
@@ -734,9 +733,9 @@ A term is defined in its own sentence when it first matters. Writer A writes is 
 
 **Reusable forms**
 
-- [Term] is defined in this work as [definition].
+- We define [term] in this work as [definition].
 - A [term] is a [category] that [distinguishing property].
-- [Description of the new object], which is called [term] in this dissertation.
+- [Description of the new object], which we call [term].
 
 **In Hang's dissertation.** Same as Hang's reference, which defines the signal before notation. Writer A's phrase in this work limits the definition to the dissertation, which fits progress and the feedback terms. Writer C's dash can be written as a which clause.
 
@@ -766,9 +765,9 @@ Each writer says what the dissertation does not cover, early and in one or two s
 
 **Reusable forms**
 
-- The scope of this dissertation is limited to [setting or population].
-- [Topic] is not directly addressed in this dissertation.
-- [Term A] is distinguished from [term B], since [the model] applies only to [condition].
+- We limit the scope of this work to [setting or population].
+- [Topic] is not directly addressed in this work.
+- We distinguish [term A] from [term B], since [the model] applies only to [condition].
 - Although evaluated in [domain], [method] can be used in [other settings] where [condition].
 
 **In Hang's dissertation.** Hang's reference has no separate pattern for scope, so this one adds to it. A scope sentence in the Introduction answers a question that a committee member would otherwise ask at the defense. The last form states an expectation and needs could or can be expected to unless it was tested.
@@ -1147,7 +1146,7 @@ Writer A and Writer B write in a formal register throughout. Writer C mixes a fo
 
 **Reusable forms**
 
-- [Subject] is modeled as [formal description], in which [components].
+- We model [subject] as [formal description], in which [components].
 - This dependency implies that [consequence].
 
 **In Hang's dissertation.** Hang's reference asks for literal wording, and Hang's draft has no contractions. That is the register of Writer A and Writer B. Writer C's conversational touches are her own voice and are not a model for this dissertation.
@@ -1435,7 +1434,7 @@ Tense follows the kind of content. An overview of a chapter is in the present (t
 **Reusable forms**
 
 - This chapter presents [content].
-- [Study] was conducted with [participants].
+- We conducted [study] with [participants].
 - [Method] infers [quantity] from [input].
 - [Measure] was higher in [condition], which suggests that [interpretation].
 - This chapter presented [content].
@@ -1503,7 +1502,7 @@ A sentence grants a point and then states the main one. The granted point opens 
 **Reusable forms**
 
 - While [what was not found], [what was found], suggesting that [interpretation].
-- Although [general case], this dissertation focuses on [narrower case].
+- Although [general case], we focus on [narrower case].
 - While [method] enables [benefit], there are several limitations that [consequence].
 
 **In Hang's dissertation.** Same as Hang's reference, which keeps the focus of the sentence in the second clause. Hang also places while after the main clause for an added contrast.
@@ -1536,7 +1535,7 @@ The approach of the dissertation is set against the usual one inside the sentenc
 
 - [Approach] by [what it does], rather than [the usual alternative].
 - [Behaviors A and B] should be [treated] jointly, rather than independently of each other.
-- Prior work [approach]. By contrast, this chapter [approach].
+- Prior work [approach]. By contrast, we [approach].
 
 **In Hang's dissertation.** Same job as the literal alternative in Hang's reference, which also offers the short form with not and whereas. The usual alternative has to be one that the cited work takes.
 
@@ -1598,10 +1597,10 @@ A sentence that reports a step often begins with its purpose. To and In order to
 
 **Reusable forms**
 
-- To [purpose], [the analysis] [action].
+- To [purpose], we [action].
 - In order to [purpose], [method] [operation] if [condition].
 
-**In Hang's dissertation.** Same as Hang's reference. In the impersonal voice the main clause takes the analysis, the study, or a passive verb as its subject.
+**In Hang's dissertation.** Same as Hang's reference. Use an active subject such as we, participants, or the method in the main clause.
 
 The related pattern in Hang's reference is [Purpose attached to an action](../writing_style_ref/hangs-writing-style-reference.md#purpose-attached-to-an-action).
 
@@ -1725,7 +1724,7 @@ A reason that governs the whole sentence is placed first. All three open sentenc
 **Reusable forms**
 
 - Because [property of the problem], [design decision].
-- Because [earlier observation], [next study or method] was designed to [purpose].
+- Because [earlier observation], we designed [next study or method] to [purpose].
 
 **In Hang's dissertation.** Hang's reference uses since for a reason and keeps a governing condition attached to its claim. Because at the start of a sentence does the same job and is common in all three.
 
@@ -1821,8 +1820,8 @@ A chapter opening tells the reader what the chapter contains and where it sits. 
 
 **Reusable forms**
 
-- This chapter introduces [method], in which [one clause]. [Method] is then [instantiated / evaluated] in [study]. The results show that [finding].
-- In the [earlier studies], [what was the case]. This chapter examines [what follows from it].
+- In this chapter, we introduce [method], in which [one clause], and [instantiate / evaluate] it in [study]. The results show that [finding].
+- In the [earlier studies], [what was the case]. In this chapter, we examine [what follows from it].
 
 **In Hang's dissertation.** Hang's study chapters open with a summary of the study and its findings, followed by where the related work is reviewed and, for the published chapters, where the work appeared. That is Writer A's opening. The summary states the finding and does not only announce the topic.
 
@@ -1852,9 +1851,9 @@ The first paragraphs of a chapter say what the previous chapter established and 
 
 **Reusable forms**
 
-- The results presented in [chapter] support [claim]. This chapter builds on those results to [purpose].
+- The results presented in [chapter] support [claim]. In this chapter, we build on those results to [purpose].
 - This limitation motivated [the work in this chapter].
-- So far, [assumption]. [Why it does not always hold]. In [chapter], [what is done about it].
+- So far, [assumption]. [Why it does not always hold]. In [chapter], we [what is done about it].
 
 **In Hang's dissertation.** Same as the handoff in Hang's reference, and Hang's chapter connections already follow Writer A. Keep the boundary that the studies used different tasks and participants, so the link is a motivation and not a single pipeline.
 
@@ -1884,7 +1883,7 @@ A chapter ends by saying what it showed and what that provides for the rest of t
 
 **Reusable forms**
 
-- This chapter presented [content]. [Method] was [instantiated / evaluated] in [study]. [Result]. These results support [claim] and provide a basis for [next step].
+- In this chapter, we presented [content] and [instantiated / evaluated] [method] in [study]. [Result]. These results support [claim] and provide a basis for [next step].
 - The next chapter describes [what follows].
 
 **In Hang's dissertation.** Hang's study chapters end with a Discussion and a Summary, which is Writer A's structure. Hang's reference says to end with a link to the next chapter only when that chapter addresses the named question.
@@ -1981,7 +1980,7 @@ A passage of related work closes by placing the dissertation next to what was ju
 
 - This dissertation leverages results in [field] about [topic], and contributes to this area by [contribution].
 - It is unclear from this work whether [open question].
-- Prior work [approach]. This chapter instead [approach], rather than [alternative].
+- Prior work [approach]. We instead [approach], rather than [alternative].
 
 **In Hang's dissertation.** Same as Hang's reference. Hang's structure is Writer A's, with one Background chapter that each study chapter points to. A difference is not by itself an advantage.
 

@@ -7,6 +7,8 @@ the advisor's style "pet peeves". Accepts .tex, .md, .txt, .pdf, .docx.
 
 Usage: structure_scan.py PAPER [--json] [--long-sentence N] [--long-para N]
 """
+from __future__ import annotations
+
 import argparse, json, re, subprocess, sys
 from pathlib import Path
 

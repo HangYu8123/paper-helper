@@ -11,9 +11,9 @@ Start with the [committee writing style reference](committee-writing-style-refer
 | [validation.md](validation.md) | Quotation, page number, link, and count checks |
 | [tools](tools/) | The scripts that build and check the reference |
 
-Each pattern says which of the three writers show it, gives reusable forms, and has a line on how it relates to Hang's dissertation. It is marked as saying the same as Hang's reference, adding to it, or differing from Hang's preference. Hang's instructions and Hang's reference take priority where the two differ. The quotations are evidence of how the three wrote, with their first person and their punctuation, and they are not text to copy.
+Each pattern says which of the three writers show it, gives reusable forms, and has a line on how it relates to Hang's writing. It is marked as saying the same as Hang's reference, adding to it, or differing from Hang's preference. Hang's instructions and Hang's reference take priority where the two differ. The quotations are evidence of how the three wrote, with their own wording and punctuation, and they are not text to copy.
 
-Prepared on October 12, 2026. No dissertation file was changed.
+Prepared on October 12, 2026. Updated on December 4, 2026 to remove the dissertation impersonal-voice rule and align reusable forms with active voice and first-person `we`. No dissertation file was changed.
 
 To change a pattern, edit `tools/authored_entries.py` and run the build and the validation from the dissertation folder. The `.md` files and `library.json` are generated, so do not edit them.
 

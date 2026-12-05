@@ -1,4 +1,4 @@
 interface:
   display_name: "Writing Style"
-  short_description: "Hang's writing style reference and the committee reference"
-  default_prompt: "Use $writing-style to check whether this sentence was reviewed before and what Hang decided about its wording."
+  short_description: "Compact general-paper writing style guide, field conventions, and evidence archive"
+  default_prompt: "Use $writing-style (starting with writing-style-guide.md) to draft or tighten this paper text or review card."

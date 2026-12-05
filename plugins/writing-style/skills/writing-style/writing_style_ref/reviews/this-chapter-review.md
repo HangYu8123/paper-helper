@@ -105,8 +105,6 @@ The results demonstrate that feedback delay has little correlation with the sele
 
 Note written with the suggestion: A chapter does not find results, so the results are the subject. "demonstrate" is kept so the claim keeps its strength. Style entry: Impersonal dissertation voice ("A chapter can propose, examine, or present, but it does not ... find results"). The next sentence keeps "This chapter systematically investigates this association", which answers the "few studies have examined" before it.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
-
 ### TC-305
 
 **Declined** · weight 3 · Concrete subject · Chapter 3 · CHARM · Chapter 3 › Study Design, `chapters/charm.tex`, line 71
@@ -125,7 +123,7 @@ The study is based on the premise that human feedback does not solely rely on ta
 
 Note written with the suggestion: The claim is the premise of the study design, and the next sentence ("To explore this, a questionnaire was developed ... and a public study was conducted") follows from it. Style entry: Study actions leading to the analytical question.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-306
 
@@ -163,8 +161,6 @@ To further investigate the non-linear relationship between human characteristics
 
 Note written with the suggestion: The method becomes the subject. Style entry: Impersonal dissertation voice. CHARM was first named as a proposal in the introduction (TC-303), so this sentence in the method section can name it directly.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
-
 ### TC-401
 
 **Declined** · weight 3 · Concrete subject · Chapter 4 · Demonstration Sidetracks · Chapter 4, `chapters/sidetracks.tex`, line 10
@@ -183,7 +179,7 @@ The question that follows is whether the imperfections in non-expert demonstrati
 
 Note written with the suggestion: The sentence before gives the result of Chapter 3, and this one names the question it raises. The opening paragraph just above already begins "This chapter completes the first stage". Style entry: Known information leading to new information.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-402
 
@@ -221,7 +217,7 @@ Thus, the focus is on identifying and investigating patterns of the noise in non
 
 Note written with the suggestion: The sentence follows "The key insight is that ...", and "Thus" already ties the focus to it.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-404
 
@@ -241,7 +237,7 @@ The analysis uses data from a public space study with 40 non-expert demonstrator
 
 Note written with the suggestion: The analysis is what uses the data. The rest of the sentence is unchanged. Style entry: Research actions.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-405
 
@@ -286,7 +282,7 @@ The premise is that some non-optimal behaviors are beyond noise or mistakes.
 
 Note written with the suggestion: The Methodology section opens with this premise, so its scope is clear without the phrase. "The key insight is as follows" comes three lines later and is unchanged.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-407
 
@@ -324,7 +320,7 @@ Here, non-optimal behaviors in human demonstrations are defined as \textit{\Thin
 
 Note written with the suggestion: "Here" keeps the sense that the term is introduced at this point. Style entry: Definitions before notation ("This chapter defines [phenomenon] as [term]" is the form in the reference; this is the third definition of the term in the chapter, after the opening paragraph and the Introduction).
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-409
 
@@ -362,8 +358,6 @@ The codebook focuses on the following four types of \thingname{}:
 
 Note written with the suggestion: The sentence sits under the heading "Codebook", and the four definitions that follow are the codebook's entries. "focuses on" is kept, since it allows that other kinds of sidetracks exist.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
-
 ### TC-411
 
 **Accepted** · weight 1 · Concrete subject · Chapter 4 · Demonstration Sidetracks · Chapter 4 › Methodology › Codebook › Alignment, `chapters/sidetracks.tex`, line 143
@@ -400,7 +394,7 @@ These imperfections are the \thingname{} defined above.
 
 Note written with the suggestion: The term is defined in the Introduction and in Section "Demonstration Sidetracks" of the Methodology, both above this Discussion. The section has no label, so "above" is used instead of a reference.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-413
 
@@ -420,7 +414,7 @@ One limitation of the analysis is that it only used demonstrations from one task
 
 Note written with the suggestion: The limitation is about the data the analysis used. Style entry: Limitations and future work.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### TC-502
 
@@ -476,8 +470,6 @@ In the experiments, $k$ is set to $20$.
 
 Note written with the suggestion: The value of $k$ is a setting of the experiments, which is what "in this chapter" meant. The comment after the sentence on the same line is left in place.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
-
 ### TC-704
 
 **Accepted** · weight 1 · Concrete subject · Chapter 7 · PHIRL · Chapter 7 › Methodology, `chapters/phirl.tex`, line 112
@@ -497,8 +489,6 @@ It is built on the key insight that \textbf{rewards inferred from a set of demon
 ~~~
 
 Note written with the suggestion: The Introduction already says "This chapter mitigates these gaps by proposing a data-efficient reward learning framework, PHIRL", which is kept. Here, at the start of the method, PHIRL is the subject, and the next sentence takes "It" so that two sentences do not both begin with "PHIRL".
-
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
 
 ### TC-707
 

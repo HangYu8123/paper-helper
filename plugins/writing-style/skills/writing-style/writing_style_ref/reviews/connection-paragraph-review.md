@@ -184,7 +184,7 @@ The results of this chapter showed that the feedback non-experts give to a robot
 
 Note written with the suggestion: Style reference, "Impersonal dissertation voice": a chapter can propose, examine, or present, and the results show. You made the same kind of change in DW-06, where "The second stage indicates" became "The results of the second stage indicate". Only the subject changes.
 
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
+Not used in a pattern: Historical dissertation decisions preferring passive voice or impersonal subjects (such as This chapter) over first-person we. That rule was removed on December 4, 2026 so writing prefers active voice with we.
 
 ### CP-09
 
@@ -289,8 +289,6 @@ The results of this chapter showed that scalar feedback, once stabilized, outper
 ~~~
 
 Note written with the suggestion: The same change as CP-08. Only the subject changes.
-
-Used in: [This chapter as the subject](../hangs-writing-style-reference.md#this-chapter-as-the-subject).
 
 ### CP-14
 

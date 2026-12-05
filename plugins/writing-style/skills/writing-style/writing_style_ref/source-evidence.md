@@ -370,9 +370,9 @@ Our results also showed that non-expert demonstrations are multi-policy and sub-
 One challenge in LfD is that high-quality demonstrations are hard to obtain
 ```
 
-## Impersonal dissertation voice
+## Active voice and matching subjects
 
-[Merged guidance](hangs-writing-style-reference.md#impersonal-dissertation-voice)
+[Merged guidance](hangs-writing-style-reference.md#active-voice-and-matching-subjects)
 
 **[CHARM, line 54](../reference_papers/CHARM/ROMAN%202025.tex)** — claude WRD-01, v1 LIB-STY-02
 

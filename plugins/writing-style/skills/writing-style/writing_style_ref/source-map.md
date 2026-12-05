@@ -1,18 +1,18 @@
 # Source map and merge decisions
 
-The reference combines all 96 reusable entries: 38 from writing-style-library-v1 and 58 from writing-style-library-claude. They are organized into 59 merged patterns. Each original entry has one primary home in the table below. Overlapping material is synthesized in that home, while the full original entry remains in the source archive. A further 13 patterns come from evidence from Hang and have no original entry.
+The reference combines all 96 reusable entries: 38 from writing-style-library-v1 and 58 from writing-style-library-claude. They are organized into 59 merged patterns. Each original entry has one primary home in the table below. Overlapping material is synthesized in that home, while the full original entry remains in the source archive. A further 12 patterns come from evidence from Hang and have no original entry.
 
 ## Resolved differences
 
 | Topic | Resolution |
 | --- | --- |
-| Paper and dissertation voice | For general research papers, prefer active voice with `we` for the authors' actions and concrete active subjects, using passive voice sparingly. Reserve the impersonal dissertation preference recorded in Claude WRD-02 (and purposeful passives) for dissertations or when impersonal prose is explicitly requested. Original first-person quotations remain evidence of Hang's paper voice. |
+| Voice and subjects | Prefer active voice with `we` for the authors' actions and concrete active subjects for methods, participants, and results, using passive voice sparingly. The earlier dissertation rule from Claude WRD-01, Claude WRD-02, HI-03, and the `this-chapter` review that replaced `we` with passive voice or impersonal openers (`this chapter`, `this dissertation`, `the analysis`) was removed on December 4, 2026. Original first-person quotations remain models of Hang's active voice. |
 | Evidence verbs | Change the grammatical subject without automatically changing found to suggested. Select the verb by the claim's evidential job. |
 | Literal synthesis wording | Replace v1's proposed Read together opening with These findings suggest or a specific statement of the connection, following Claude's literal wording preference. Preserve the underlying synthesis structure. |
 | Sentence length and fixed counts | Keep the observed short-to-medium cadence, but treat about 20 words, seven introduction moves, one intuition, and a three-sentence example as flexible patterns. Preserve meaning and necessary conditions. |
 | Scalar scales | Scope Claude's 0 to 10 correction to the relevant STEADY scalar feedback context. Current introduction and discussion passages distinguish STEADY's 0 to 10 from CHARM's five-point scale. Do not impose one range on every signal. |
 | Progress wording | Prefer degree of completion / degree of task completion and the recorded under-explored as a human teaching signal wording. Preserve formal definitions and numerical ranges by chapter. |
-| Null results | No difference was detected describes the tested result. It does not establish equivalence or justify the difference vanishes. |
+| Null results | We did not detect a difference describes the tested result in active voice. It does not establish equivalence or justify the difference vanishes. |
 | Hypothesis verdicts | Retain supported / not supported wording, with the same evidential limits; an equality hypothesis is not established merely by a nonsignificant difference test. |
 | Shared references | Keep the reference-state explanation and the possibility of user-dependent scaling. Common endpoints do not imply identical intermediate annotations. |
 | Source grammar and counts | Preserve original quotations and approximate counts in the archive. Use polished reusable forms in the guide. Corpus absence and frequency do not establish grammatical bans or writing quotas. |
@@ -38,7 +38,7 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | [Accuracy consistency and robustness](hangs-writing-style-reference.md#accuracy-consistency-and-robustness) | 1 | Says to name which comparison each chapter made. |  | DW-05 |
 | [Hedges and degree words](hangs-writing-style-reference.md#hedges-and-degree-words) | 8 | Adds would be expected to, and a caution about lowering can in a sentence Hang wrote. |  | DW-12, DW-35, DW-39 |
 | [Value words and novelty](hangs-writing-style-reference.md#value-words-and-novelty) | 1 |  |  | DW-59 |
-| [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice) | 14 | A chapter is not the subject of collected or found. | Points to This chapter as the subject, and cites Hang's instruction on the impersonal voice. | HI-03, DW-20, DW-06, OA-505 |
+| [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects) | 4 | A stage or chapter is not the subject of findings or data collection. | Matches the subject to the actual actor. On December 4, 2026, replaced the dissertation impersonal-voice rule with active voice and we. | DW-06 |
 | [Reporting findings and interpretations](hangs-writing-style-reference.md#reporting-findings-and-interpretations) | 21 | Keep the reporting frame of a result. Which suggests that is added as a form. | Suggesting that is Hang's form as well as which suggests that. Associated with for an association. | DW-20, DW-36, DW-19, CP-17, CP-14, CP-10 |
 | [Reporting a difference that was not detected](hangs-writing-style-reference.md#reporting-a-difference-that-was-not-detected) | 15 | Similar performance for a planned comparison. | Hang's own wording of September 26, and three more no-difference claims changed the same way. | HI-01, DW-37, HE-14, OA-605, OA-601 |
 | [Numbers and measured comparisons](hangs-writing-style-reference.md#numbers-and-measured-comparisons) | 12 | Compared with in a sentence, against inside parentheses. | Corrections that made a number agree with its chapter were accepted. | DW-07, DW-11, DW-02, OA-107, OA-115, OA-716 |
@@ -69,7 +69,6 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | [Correcting a sentence without rewording it](hangs-writing-style-reference.md#correcting-a-sentence-without-rewording-it) | 32 | New pattern. | Adds the decline rates by where a passage came from, the corrections accepted later on their own, and slide lines. | DW-37, DW-56, DW-52, DW-25, DW-26, DW-38, OA-101, S03-S01, TC-301, OA-806, OA-810, S03-G01 |
 | [Complete clauses in place of elliptical endings](hangs-writing-style-reference.md#complete-clauses-in-place-of-elliptical-endings) | 12 | New pattern. |  | DW-22, DW-06, DW-12 |
 | [Future work drafted from notes](hangs-writing-style-reference.md#future-work-drafted-from-notes) | 20 | New pattern. | Hang later reworded the accepted agentic robotics text into a direct description of the setting. | DW-47, DW-57, DW-53, HE-03, DW-43, DW-48 |
-| [This chapter as the subject](hangs-writing-style-reference.md#this-chapter-as-the-subject) | 46 |  | New pattern. | HI-08, HE-08, HE-09, TC-305, TC-401, TC-403, TC-404, TC-408, TC-406, TC-413, TC-412, CP-08, TC-304, TC-307, TC-410, TC-506, TC-704, CP-13 |
 | [Chapter openings](hangs-writing-style-reference.md#chapter-openings) | 66 |  | New pattern. | HI-10, HI-02, HI-09, HE-07, HE-10, HE-11, HE-13, C6-01, C5-01, C5-03, C6-03, C6-04, C7-01, C4-03, C5-02, C7-02, TC-405, C4-02, C4-04, C7-03, C5-04 |
 | [Qualifying a result](hangs-writing-style-reference.md#qualifying-a-result) | 37 |  | New pattern. | HI-01, OA-123, OA-713, OA-722, OA-116, OA-721, OA-709, OA-606, OA-108, OA-119, OA-408, OA-506, OA-710, OA-718, OA-719, OA-305, OA-703 |
 | [Study overview tables](hangs-writing-style-reference.md#study-overview-tables) | 33 |  | New pattern. | CT-08, CT-05, CT-09, CT-04, CT-10, CT-03, CT-06, CT-07, CT-01 |
@@ -79,14 +78,14 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | [A motivation told as a story](hangs-writing-style-reference.md#a-motivation-told-as-a-story) | 53 |  | New pattern. | HI-14, HI-13, HI-12, HI-15, HI-17, DL01, VO07, VO08, VO01, TX01, TX02, TX03, VO04, VO05, VO14 |
 | [Future work and the closing slide in a talk](hangs-writing-style-reference.md#future-work-and-the-closing-slide-in-a-talk) | 14 |  | New pattern. | HI-16, SL-R18, SL-R19, SL-R10, S67-S01, S67-W02 |
 
-267 pieces of evidence are cited by at least one pattern. Of the 178 review decisions with weight 3 or more, 144 are cited and the others are listed with a reason in [preference-signals.md](preference-signals.md#strong-signals-not-used-in-a-pattern).
+247 pieces of evidence are cited by at least one pattern. Of the 178 review decisions with weight 3 or more, 135 are cited and the others are listed with a reason in [preference-signals.md](preference-signals.md#strong-signals-not-used-in-a-pattern).
 
 ## Coverage by category
 
 | Category | Patterns |
 | --- | ---: |
 | Vocabulary | 11 |
-| Wording preference | 14 |
+| Wording preference | 13 |
 | Writing style | 10 |
 | Sentence style | 9 |
 | Sentence structure | 12 |
@@ -104,7 +103,7 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | v1 LIB-VOC-05 | Information dimensions rather than undifferentiated richness | [Information dimensions](hangs-writing-style-reference.md#information-dimensions) |
 | v1 LIB-VOC-06 | Accuracy, consistency, and robustness with named dimensions | [Accuracy consistency and robustness](hangs-writing-style-reference.md#accuracy-consistency-and-robustness) |
 | v1 LIB-STY-01 | Practical purpose before abstract importance | [Practical purpose](hangs-writing-style-reference.md#practical-purpose) |
-| v1 LIB-STY-02 | Visible research actions and subjects that match the rhetorical level | [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice) |
+| v1 LIB-STY-02 | Visible research actions and subjects that match the rhetorical level | [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects) |
 | v1 LIB-STY-03 | Human-aware diagnosis of teaching imperfections | [Describing human teaching without blame](hangs-writing-style-reference.md#describing-human-teaching-without-blame) |
 | v1 LIB-STY-04 | Confidence through an inspectable mechanism | [Explaining the mechanism](hangs-writing-style-reference.md#explaining-the-mechanism) |
 | v1 LIB-STY-05 | Separate observation, interpretation, and explanation | [Observation interpretation and explanation](hangs-writing-style-reference.md#observation-interpretation-and-explanation) |
@@ -145,8 +144,8 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | claude VOC-08 | · Words for the setting and the gap | [Teachers and collection settings](hangs-writing-style-reference.md#teachers-and-collection-settings) |
 | claude VOC-09 | · Words for earlier research | [Prior work and research gaps](hangs-writing-style-reference.md#prior-work-and-research-gaps) |
 | claude VOC-10 | · Value words, used sparingly | [Value words and novelty](hangs-writing-style-reference.md#value-words-and-novelty) |
-| claude WRD-01 | · "In this work" becomes "In this chapter" or "This dissertation" | [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice) |
-| claude WRD-02 | · First person becomes impersonal | [Impersonal dissertation voice](hangs-writing-style-reference.md#impersonal-dissertation-voice) |
+| claude WRD-01 | · "In this work" becomes "In this chapter" or "This dissertation" | [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects) |
+| claude WRD-02 | · First person becomes impersonal | [Active voice and matching subjects](hangs-writing-style-reference.md#active-voice-and-matching-subjects) |
 | claude WRD-03 | · A result that was not significant | [Reporting a difference that was not detected](hangs-writing-style-reference.md#reporting-a-difference-that-was-not-detected) |
 | claude WRD-04 | · Numbers in a result sentence | [Numbers and measured comparisons](hangs-writing-style-reference.md#numbers-and-measured-comparisons) |
 | claude WRD-05 | · Comparing two things | [Numbers and measured comparisons](hangs-writing-style-reference.md#numbers-and-measured-comparisons) |
@@ -194,7 +193,7 @@ The Chapter 8 writing review of October 12, 2026 was the first review brought in
 | claude STO-11 | · Related work ends with the difference | [Related work ending with the specific difference](hangs-writing-style-reference.md#related-work-ending-with-the-specific-difference) |
 | claude STO-12 | · An observed episode as evidence | [An observed episode in action order](hangs-writing-style-reference.md#an-observed-episode-in-action-order) |
 
-The pattern that held Claude SEN-04 was titled A colon that introduces the point before the review. It is now Few colons and semicolons.
+The pattern that held Claude SEN-04 was titled A colon that introduces the point before the review. It is now Few colons and semicolons. The pattern that held v1 LIB-STY-02, claude WRD-01, and claude WRD-02 was titled Impersonal dissertation voice before December 4, 2026; that dissertation rule was removed and the pattern is now Active voice and matching subjects. The dissertation-only pattern This chapter as the subject was removed at the same time.
 
 ## Archive and maintenance
 
