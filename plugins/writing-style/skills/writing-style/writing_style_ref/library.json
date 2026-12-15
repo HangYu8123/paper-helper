@@ -1271,6 +1271,13 @@
         "Future work and the closing slide in a talk"
       ],
       "weight": 67
+    },
+    {
+      "text": "Avoid self-deprecation when stating scope, simplifications, or future extensions. Frame needed additions constructively (such as [System] can benefit from [additional components]) and state the rationale for a scoped choice (such as for simplicity) instead of diminishing the work with still a simple or repeated only.",
+      "patterns": [
+        "Limitations and future work"
+      ],
+      "weight": 29
     }
   ],
   "uncited": {
@@ -3041,16 +3048,18 @@
         "c:WRD-09",
         "v:STY-06"
       ],
-      "guidance": "Name the study design or method assumption, explain the limit it places on a claim, and identify a matching next test. A useful limitation says what cannot yet be concluded and what evidence would address it. For planned work, use Future work could, One planned step is to, and would for what the planned study does. Keep the scope of a plan general, with such as for an example source, when exact tracks, years, or counts would commit the plan to details that may change.",
+      "guidance": "Name the study design or method assumption, explain the limit it places on a claim, and identify a matching next test. A useful limitation says what cannot yet be concluded and what evidence would address it. Avoid self-deprecation: state scope, simplifications, and future extensions neutrally or constructively rather than belittling the work with diminishing phrasing (such as still a simple framework or repeated only). For planned work, use Future work could, One planned step is to, and would for what the planned study does. Keep the scope of a plan general, with such as for an example source, when exact tracks, years, or counts would commit the plan to details that may change.",
       "forms": [
         "One limitation is that [specific design constraint].",
         "Because [design choice], [behavior] may differ in [unexamined setting].",
+        "[System] can benefit from [additional components] when [broader setting].",
+        "[Component] draws on [source] and uses [subset] for simplicity.",
         "Future work could investigate [question] by [specific extension].",
         "One planned step is to [action]. Another planned step is to [action].",
         "Future work could compare these [strategies] under [shared condition].",
         "This would begin by [verb]-ing [sources], such as [example], and [verb]-ing [result]."
       ],
-      "boundary": "Do not replace a scoped contribution with a generic disclaimer. A future extension is a proposed action or hypothesis, not an established improvement or a commitment to conduct the study. Hang also writes future work can consider and can be beneficial in future-work sentences, and suggestions to change them were declined. Do not insert a new limitation into a chapter. Hang declined each inserted limitation sentence in the overall assessment and accepted the one change that extended Hang's own limitation sentence with what it means.",
+      "boundary": "Do not replace a scoped contribution with a generic disclaimer. Do not self-deprecate when describing what was built or scoped: frame needed additions constructively (for example, \"HAAAR can benefit from more components when running it on real robots\" instead of \"HAAAR is still a simple framework, and running it on real robots needs more components\") and give the rationale for a scoped source (for example, \"The seed skill library draws on the main-track papers of an HRI conference, and its knowledge base uses their titles and abstracts for simplicity\" instead of repeating \"only\"). A future extension is a proposed action or hypothesis, not an established improvement or a commitment to conduct the study. Hang also writes future work can consider and can be beneficial in future-work sentences, and suggestions to change them were declined. Do not insert a new limitation into a chapter. Hang declined each inserted limitation sentence in the overall assessment and accepted the one change that extended Hang's own limitation sentence with what it means.",
       "review": [
         {
           "item": "DW-32",

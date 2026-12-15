@@ -29,7 +29,7 @@ PET_PEEVES = [
     (r"\butili[sz](e|es|ed|ing|ation)\b", "'utilize' (advisor prefers 'use')"),
     (r"\bin order to\b", "'in order to' (could be 'to')"),
     (r"\b(clearly|definitely|extremely|very|obviously)\b", "intensifier adverb"),
-    (r"\b(simple|minor|small)\s+(contribution|approach|method|change|extension|modification)", "possibly disparaging own work"),
+    (r"\b(?:still\s+a\s+)?(?:simple|minor|small|basic)\s+(?:contribution|approach|method|framework|system|prototype|change|extension|modification)\b", "possibly self-deprecating / disparaging own work"),
     (r"\b(some|several|many|these|other|prior|previous|recent|existing)\s+works\b", "'works' meaning papers"),
     (r"(^|(?<!\bal)[.;:]\s+)\[\d+(?:[,\u2013-]\s*\d+)*\]\s+(show|shows|showed|demonstrate|demonstrated|propose|proposed|found|present|presented|use|used|address|addressed)", "numeric citation used as a noun"),
     (r"\\cite[pt]?\{[^}]*\}\s+(show|shows|showed|demonstrate|demonstrated|propose|proposed|found|present|presented|address|addressed)\b", "citation possibly used as a noun"),

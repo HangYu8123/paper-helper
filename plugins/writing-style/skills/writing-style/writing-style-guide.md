@@ -7,7 +7,7 @@ Read this guide first before drafting or revising a paper, a review, or review-p
 ## Core philosophy
 
 1. **Say what the authors or method did, what was found, and what it means.** Prefer active voice, concrete subjects, and direct explanations.
-2. **Match claim strength to the evidence.** State an observation firmly within its scope, qualify an interpretation, and present an untested explanation as a possibility.
+2. **Match claim strength to the evidence.** State an observation firmly within its scope, qualify an interpretation, present an untested explanation as a possibility, and avoid self-deprecation when stating scope or limitations.
 3. **Explain through operations.** Describe a method by its input, operation, and output before naming any benefit.
 4. **Keep terms stable.** A defined term keeps one meaning. Do not rotate synonyms for variety.
 5. **Use literal wording.** Name the relation between ideas with plain verbs and connectors, not figures of speech or AI-cliché filler.
@@ -36,23 +36,24 @@ In the forms below, square brackets mark slots to fill. In the examples, ✗ mar
 5. Give the measure, baseline, condition, and uncertainty together. Report a correlation value instead of `fairly correlated`.
 6. Report a nonsignificant test as a difference that was not detected (`we did not detect a difference`), never as equivalence.
 7. Qualify a sentence only where it misstates the evidence. Do not narrow a positive result that the paper tests, and do not add sentences that only say the evidence is weak.
-8. Give each sentence one main job. Keep together a governing condition and its claim, a result and the `which` clause that interprets it, and a list and the sentence that introduces it.
-9. Define a term in ordinary language before notation. Give the intuition before the operations and the evaluation.
-10. Open a paper or section with the practical stake or specific limitation, not a stock sentence (`In recent years...`, `With the rapid development of...`). Move from the gap and aim to the approach, findings, and contributions without forcing a fixed paragraph count.
-11. Use few colons and semicolons. Say the relation with `which`, `since`, `because`, `such as`, or `whereas`, or start a new sentence. Replace em dashes.
-12. Write complete clauses. A comparison gets its own subject and verb.
-13. Use literal verbs such as `suggest`, `are consistent with`, `help explain`, and `provide`. Avoid AI clichés (`delve`, `landscape`, `pivotal`, `underscore`, `multifaceted`), meta-announcements (`It is worth noting that`), and empty trailing commentary (`highlighting the importance of...`).
-14. Correct an error in the author's sentence without rewording it. Offer any rewording as a separate suggestion.
-15. Move, cut, and correct before writing new sentences. Add a sentence only when asked or when a fact the results depend on is missing.
-16. In text drafted from the author's notes, write what the notes say. Do not add a closing sentence that links the point back to the larger work.
-17. Choose terms the author or field already uses. Define terms the reader needs explained.
-18. State the thesis of a long work in one sentence.
-19. Write for a reader from a neighboring field. Gloss terms at first use, name the members of any counted set, give one case after a general claim, and give the measure and size of each comparative claim in an abstract, introduction, or summary.
-20. Before changing a sentence, check any record of the author's earlier decisions on it. Raise a declined change again only as a question.
-21. In text that an assistant drafts or revises, remove patterns that read as machine-written: a contrast with a claim nobody made, importance claimed in general terms, a sentence announcing that a point matters, a trailing clause that only comments, a set of three by habit, stacked hedges, consecutive additive connectors, and a closing sentence that restates its paragraph. Fix the pattern without introducing another pattern.
-22. Keep most sentences plain and descriptive, and do not use absolute or extreme words (`the only`, `completely`, `always`, `never`, `dramatically`, `vastly`) unless the claim is literally true or part of a technical term. Keep the story of the research (problem, why it matters, key intuition, contributions) to the abstract, introduction, conclusion, and the few sentences stating the main point of a method or results section.
-23. Apply the same direct, concrete, active, plain-tone rules when writing review-page cards, titles, options, critiques, and evidence explanations.
-24. On slides and in talks or videos, use few words in a spoken, scientific but casual tone, report results as measured, keep premises plain, and tell motivation as a story about the problem.
+8. Do not self-deprecate. Describe design choices, scope, and future extensions neutrally or constructively rather than belittling the work with diminishing phrases (`is still a simple`, `minor`, or repeated `only`). Frame what would strengthen the system (`can benefit from`) and name the rationale for a simplification (`for simplicity`).
+9. Give each sentence one main job. Keep together a governing condition and its claim, a result and the `which` clause that interprets it, and a list and the sentence that introduces it.
+10. Define a term in ordinary language before notation. Give the intuition before the operations and the evaluation.
+11. Open a paper or section with the practical stake or specific limitation, not a stock sentence (`In recent years...`, `With the rapid development of...`). Move from the gap and aim to the approach, findings, and contributions without forcing a fixed paragraph count.
+12. Use few colons and semicolons. Say the relation with `which`, `since`, `because`, `such as`, or `whereas`, or start a new sentence. Replace em dashes.
+13. Write complete clauses. A comparison gets its own subject and verb.
+14. Use literal verbs such as `suggest`, `are consistent with`, `help explain`, and `provide`. Avoid AI clichés (`delve`, `landscape`, `pivotal`, `underscore`, `multifaceted`), meta-announcements (`It is worth noting that`), and empty trailing commentary (`highlighting the importance of...`).
+15. Correct an error in the author's sentence without rewording it. Offer any rewording as a separate suggestion.
+16. Move, cut, and correct before writing new sentences. Add a sentence only when asked or when a fact the results depend on is missing.
+17. In text drafted from the author's notes, write what the notes say. Do not add a closing sentence that links the point back to the larger work.
+18. Choose terms the author or field already uses. Define terms the reader needs explained.
+19. State the thesis of a long work in one sentence.
+20. Write for a reader from a neighboring field. Gloss terms at first use, name the members of any counted set, give one case after a general claim, and give the measure and size of each comparative claim in an abstract, introduction, or summary.
+21. Before changing a sentence, check any record of the author's earlier decisions on it. Raise a declined change again only as a question.
+22. In text that an assistant drafts or revises, remove patterns that read as machine-written: a contrast with a claim nobody made, importance claimed in general terms, a sentence announcing that a point matters, a trailing clause that only comments, a set of three by habit, stacked hedges, consecutive additive connectors, and a closing sentence that restates its paragraph. Fix the pattern without introducing another pattern.
+23. Keep most sentences plain and descriptive, and do not use absolute or extreme words (`the only`, `completely`, `always`, `never`, `dramatically`, `vastly`) unless the claim is literally true or part of a technical term. Keep the story of the research (problem, why it matters, key intuition, contributions) to the abstract, introduction, conclusion, and the few sentences stating the main point of a method or results section.
+24. Apply the same direct, concrete, active, plain-tone rules when writing review-page cards, titles, options, critiques, and evidence explanations.
+25. On slides and in talks or videos, use few words in a spoken, scientific but casual tone, report results as measured, keep premises plain, and tell motivation as a story about the problem.
 
 ## 1. Word choice
 
@@ -185,9 +186,18 @@ Qualify a sentence when it misstates what the evidence shows. That covers a null
 
 Keep the treatment or reference condition attached to a benefit, as in [signal] can benefit learning when [condition]. Name the processing method when properly handled would hide the actual operation. Do not delete when or if while tightening a sentence. Would does not become does without evidence.
 
+### Avoid self-deprecation
+
+Do not belittle or undersell your own system, method, dataset, or design choices. State scope, simplifications, and gaps neutrally or constructively rather than calling what was built `still a simple [framework]`, `just a basic [system]`, or `minor`, and avoid stacking minimizing qualifiers such as `only` or `merely` around a deliberate scoping choice. When a system needs extensions for a broader setting, frame what would strengthen it (`can benefit from [extension]`) instead of presenting the current system as deficient. When a component intentionally uses a smaller or simpler source, state what it uses plainly and give the design rationale (`for simplicity`, `to keep the scope focused`) instead of apologizing with repeated `only`. Honest scope and limitations remain factual without self-deprecation.
+
+**Forms.** [System] can benefit from [additional components] when [broader setting]. [Component] draws on [source] and uses [subset] for simplicity.
+
+- ✗ “HAAAR is still a simple framework, and running it on real robots needs more components.” → ✓ “HAAAR can benefit from more components when running it on real robots.”
+- ✗ “The seed skill library draws only on the main-track papers of one HRI conference, and its knowledge base uses only their titles and abstracts.” → ✓ “The seed skill library draws on the main-track papers of an HRI conference, and its knowledge base uses their titles and abstracts for simplicity.”
+
 ### Limitations and future work
 
-A limitation names the design choice or assumption, the claim it limits, and the test that would address it. Announce it in a short sentence and list each limit with its consequence, without apology. Write planned work with Future work could, One planned step is to, and would for what a planned study does. Keep the scope of a plan general, with such as before an example, when exact details may change. Do not replace a scoped contribution with a generic disclaimer. Future work can consider and can be beneficial are the author's forms.
+A limitation names the design choice or assumption, the claim it limits, and the test that would address it. Announce it in a short sentence and list each limit with its consequence, without apology or self-deprecation. Write planned work with Future work could, One planned step is to, and would for what a planned study does. Keep the scope of a plan general, with such as before an example, when exact details may change. Do not replace a scoped contribution with a generic disclaimer. Future work can consider and can be beneficial are the author's forms.
 
 - ✗ “Future work should extend [method]” → ✓ “Future work could extend [method]”
 - ✗ “These strategies should be compared” → ✓ “These strategies would be compared”
